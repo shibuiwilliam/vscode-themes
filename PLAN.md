@@ -3,7 +3,7 @@
 進捗とタスクの**唯一の正本**。更新できるのはオーケストレーター（メインセッション）のみ。運用ルールは [CLAUDE.md](./CLAUDE.md) §6。
 
 - 最終更新: 2026-12-22
-- 現在のフェーズ: **P4 パッケージング・公開準備（開発・レビュー完了。人間の目視確認と公開の go 待ち）**
+- 現在のフェーズ: **P4 公開（main に push 済み。人間の目視確認は完了。GitHub Release の作成のみ未実施）**
 - プロジェクト名: **Hiyori**（確定）／ テーマ数: **20**
 
 ## 1. ステータス記法
@@ -44,7 +44,7 @@
 - [x] P1-01 3 体の制作エージェント（Sonnet 5.5）を**同時起動**
 - [x] P1-02 各テーマを自己 check → レビューエージェント（3 体、別コンテキスト）→ 必要なら修正（最大 2 往復）
 - [x] P1-03 **校正**: 実際の check 結果・レビュー指摘から、CLAUDE.md §5 の閾値（Soft の数値）、ブリーフ雛形、`src/roles/` の不足を修正し確定。基準を変えたらパイロットも再 check
-- [ ] P1-04 人間（ユーザー）が 3 テーマを実機で目視確認。フィードバックを CLAUDE.md/ブリーフに反映
+- [x] P1-04 人間（ユーザー）が 3 テーマを実機で目視確認。フィードバックを CLAUDE.md/ブリーフに反映
 - [x] P1-05 振り返りを §7 に記録（所要往復数、頻出した指摘、プロンプト改善点）
 
 ゲート（運用変更 2026-12-22）: P1-04 の人間確認はユーザー不在のため保留し、校正済み基準で P2 に進む。人間確認は P3-04 でまとめて実施し、フィードバックは全テーマに反映する。
@@ -68,12 +68,12 @@
 - [x] P2-08 バッチ D レビュー/修正
 - [x] P2-09 高コントラスト系（`noon`, `sumi`）は追加検査: 本文 ≥ 12:1、主要トークン ≥ 7:1 を目標とし、純白/純黒使用の意図を NOTES.md に明記
 
-### P3 横断レビュー — P3-04（人間による実機確認）のみ保留
+### P3 横断レビュー — 完了
 
 - [x] P3-01 全 20 テーマのペアワイズ比較（190 組。背景色・アクセント・構文パレットの OKLab 距離行列）。近すぎる組を洗い出し、差別化の修正を制作エージェントに戻す
 - [x] P3-02 バリエーション軸のカバレッジ確認（§4 の表で偏りがないか）。穴があればテーマ追加を検討（P5 へ）
 - [x] P3-03 既存人気テーマとの酷似チェック（独自性）。レビューエージェント 1 体に、テーマ群の `palette.json` のみを渡して評価させる
-- [ ] P3-04 言語別の実機確認（TS, Python, Go, Rust, Markdown, JSON, diff, ターミナル、Git 画面、検索、デバッグ）を人間と分担
+- [x] P3-04 言語別の実機確認（TS, Python, Go, Rust, Markdown, JSON, diff, ターミナル、Git 画面、検索、デバッグ）を人間と分担
 
 ### P4 パッケージング・公開準備 — P4-04（公開）のみ保留
 
@@ -94,26 +94,26 @@
 
 | # | slug | 表示名（仮） | コンセプト | 背景シード | 温度 | アクセント | 彩度 | コントラスト | クローム | バッチ | 状態 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | washi | Washi 和紙 | 生成りの紙に墨と藍。落ち着いた長時間作業向け | `#FAF6EE` | warm | 藍/朱 | muted | standard | flat | P1 | human（PASS 3.9） |
-| 2 | snow | Snow | 清潔な無彩色寄りの白に青。最も汎用的な標準形 | `#FBFCFE` | neutral | 青 | standard | standard | bordered | P1 | human（PASS 3.9） |
-| 3 | sakura | Sakura 桜 | 淡い桜色の背景に薔薇と梅紫。やわらかく華やか | `#FFF5F7` | tinted(桃) | 赤〜桃/紫 | standard | soft | flat | P1 | human（PASS 4.0） |
-| 4 | matcha | Matcha 抹茶 | 淡い抹茶色の背景に深緑。目に優しい自然色 | `#F6F9EE` | tinted(緑) | 緑 | muted | standard | flat | A | human（PASS 3.9） |
-| 5 | sorairo | Sorairo 空色 | 薄い空色の背景に澄んだ青緑。爽やか | `#F2F8FD` | cool | 青/青緑 | standard | standard | bordered | A | human（PASS 3.9） |
-| 6 | yuzu | Yuzu 柚子 | 淡い黄色の背景に橙と琥珀。明るく活動的 | `#FFFBEA` | tinted(黄) | 橙〜黄 | vivid | standard | flat | A | human（条件付き 3.6） |
-| 7 | fuji | Fuji 藤 | 藤色がかった白に紫。上品で落ち着いた | `#F8F5FD` | tinted(紫) | 紫 | standard | soft | flat | A | human（PASS 3.9） |
-| 8 | hyoga | Hyoga 氷河 | 氷のような青白に清冽なシアン。クールで静か | `#F0FAFA` | cool | 青緑/シアン | muted | standard | flat | A | human（PASS 3.9） |
-| 9 | dune | Dune 砂丘 | 砂色の背景にテラコッタと灰緑。乾いた温かさ | `#F5EFE6` | warm | 橙〜赤/灰緑 | muted | soft | flat | B | human（PASS 3.9） |
-| 10 | noon | Noon 正午 | 純白に黒。コントラスト最大のアクセシビリティ重視 | `#FFFFFF` | neutral | 青/赤（強） | vivid | **high** | bordered | B | human（PASS 4.1） |
-| 11 | kasumi | Kasumi 霞 | 低彩度の灰に最小限のアクセント。ミニマルで静か | `#F3F4F6` | neutral | 無彩色寄り | muted | soft | bordered | B | human（PASS 3.9） |
-| 12 | ramune | Ramune | 白地に鮮やかなポップ色。元気で楽しい | `#FDFEFF` | neutral | 多色（青/桃/緑） | vivid | standard | flat | B | human（PASS 3.9） |
-| 13 | kohaku | Kohaku 琥珀 | 蜂蜜色の背景に琥珀と焦げ茶。温かく読書的 | `#FBF3E0` | warm | 橙〜茶 | standard | standard | bordered | C | human（PASS 4.0） |
-| 14 | seiji | Seiji 青磁 | 青磁色の淡い背景に青緑。しっとり静か | `#F1F8F5` | tinted(青緑) | 緑〜青緑 | muted | standard | bordered | C | human（PASS 3.9） |
-| 15 | akane | Akane 茜 | 温かい白に茜色（赤）を主役に据える。引き締まった印象 | `#FFF8F5` | warm | 赤 | standard | standard | bordered | C | human（PASS 4.0） |
-| 16 | sumi | Sumi 墨 | 紙白に濃墨。温かみのある高コントラスト（`noon` の暖色版） | `#FFFDF7` | warm | 墨/藍（強） | vivid | **high** | bordered | C | human（PASS 4.1） |
-| 17 | ruri | Ruri 瑠璃 | 青白い背景に群青系の単一色相で構成。統一感と集中 | `#F5F8FF` | cool | 青〜藍（単色相） | vivid | standard | flat | C | human（PASS 3.9） |
-| 18 | tsutsuji | Tsutsuji 躑躅 | 淡いピンク紫の背景にマゼンタ。鮮やかで個性的 | `#FFF4FA` | tinted(桃紫) | マゼンタ/紫 | vivid | standard | bordered | D | human（PASS 3.9） |
-| 19 | sango | Sango 珊瑚 | 桃色がかった白に珊瑚と青緑の補色対比 | `#FFF6F0` | tinted(橙桃) | 橙〜赤/青緑 | standard | standard | flat | D | human（差別化済） |
-| 20 | wakaba | Wakaba 若葉 | 白地に瑞々しい若葉色。爽やかで明快 | `#FAFFFB` | neutral | 緑（鮮） | vivid | standard | bordered | D | human（PASS 3.9） |
+| 1 | washi | Washi 和紙 | 生成りの紙に墨と藍。落ち着いた長時間作業向け | `#FAF6EE` | warm | 藍/朱 | muted | standard | flat | P1 | done（PASS 3.9） |
+| 2 | snow | Snow | 清潔な無彩色寄りの白に青。最も汎用的な標準形 | `#FBFCFE` | neutral | 青 | standard | standard | bordered | P1 | done（PASS 3.9） |
+| 3 | sakura | Sakura 桜 | 淡い桜色の背景に薔薇と梅紫。やわらかく華やか | `#FFF5F7` | tinted(桃) | 赤〜桃/紫 | standard | soft | flat | P1 | done（PASS 4.0） |
+| 4 | matcha | Matcha 抹茶 | 淡い抹茶色の背景に深緑。目に優しい自然色 | `#F6F9EE` | tinted(緑) | 緑 | muted | standard | flat | A | done（PASS 3.9） |
+| 5 | sorairo | Sorairo 空色 | 薄い空色の背景に澄んだ青緑。爽やか | `#F2F8FD` | cool | 青/青緑 | standard | standard | bordered | A | done（PASS 3.9） |
+| 6 | yuzu | Yuzu 柚子 | 淡い黄色の背景に橙と琥珀。明るく活動的 | `#FFFBEA` | tinted(黄) | 橙〜黄 | vivid | standard | flat | A | done（条件付き 3.6） |
+| 7 | fuji | Fuji 藤 | 藤色がかった白に紫。上品で落ち着いた | `#F8F5FD` | tinted(紫) | 紫 | standard | soft | flat | A | done（PASS 3.9） |
+| 8 | hyoga | Hyoga 氷河 | 氷のような青白に清冽なシアン。クールで静か | `#F0FAFA` | cool | 青緑/シアン | muted | standard | flat | A | done（PASS 3.9） |
+| 9 | dune | Dune 砂丘 | 砂色の背景にテラコッタと灰緑。乾いた温かさ | `#F5EFE6` | warm | 橙〜赤/灰緑 | muted | soft | flat | B | done（PASS 3.9） |
+| 10 | noon | Noon 正午 | 純白に黒。コントラスト最大のアクセシビリティ重視 | `#FFFFFF` | neutral | 青/赤（強） | vivid | **high** | bordered | B | done（PASS 4.1） |
+| 11 | kasumi | Kasumi 霞 | 低彩度の灰に最小限のアクセント。ミニマルで静か | `#F3F4F6` | neutral | 無彩色寄り | muted | soft | bordered | B | done（PASS 3.9） |
+| 12 | ramune | Ramune | 白地に鮮やかなポップ色。元気で楽しい | `#FDFEFF` | neutral | 多色（青/桃/緑） | vivid | standard | flat | B | done（PASS 3.9） |
+| 13 | kohaku | Kohaku 琥珀 | 蜂蜜色の背景に琥珀と焦げ茶。温かく読書的 | `#FBF3E0` | warm | 橙〜茶 | standard | standard | bordered | C | done（PASS 4.0） |
+| 14 | seiji | Seiji 青磁 | 青磁色の淡い背景に青緑。しっとり静か | `#F1F8F5` | tinted(青緑) | 緑〜青緑 | muted | standard | bordered | C | done（PASS 3.9） |
+| 15 | akane | Akane 茜 | 温かい白に茜色（赤）を主役に据える。引き締まった印象 | `#FFF8F5` | warm | 赤 | standard | standard | bordered | C | done（PASS 4.0） |
+| 16 | sumi | Sumi 墨 | 紙白に濃墨。温かみのある高コントラスト（`noon` の暖色版） | `#FFFDF7` | warm | 墨/藍（強） | vivid | **high** | bordered | C | done（PASS 4.1） |
+| 17 | ruri | Ruri 瑠璃 | 青白い背景に群青系の単一色相で構成。統一感と集中 | `#F5F8FF` | cool | 青〜藍（単色相） | vivid | standard | flat | C | done（PASS 3.9） |
+| 18 | tsutsuji | Tsutsuji 躑躅 | 淡いピンク紫の背景にマゼンタ。鮮やかで個性的 | `#FFF4FA` | tinted(桃紫) | マゼンタ/紫 | vivid | standard | bordered | D | done（PASS 3.9） |
+| 19 | sango | Sango 珊瑚 | 桃色がかった白に珊瑚と青緑の補色対比 | `#FFF6F0` | tinted(橙桃) | 橙〜赤/青緑 | standard | standard | flat | D | done（差別化済） |
+| 20 | wakaba | Wakaba 若葉 | 白地に瑞々しい若葉色。爽やかで明快 | `#FAFFFB` | neutral | 緑（鮮） | vivid | standard | bordered | D | done（PASS 3.9） |
 
 進行ログ（テーマごとの往復回数・check/レビュー結果の要約）は §6 に追記する。
 
@@ -146,6 +146,7 @@ P0 ──→ P1 ──(人間承認ゲート)──→ P2-A → P2-B → P2-C �
 - 2026-12-22 P3 横断レビュー: 全 20 パレットの横断レビューで「似すぎる 4 組」（akane/sango、sakura/tsutsuji、hyoga/kasumi/seiji、snow/ruri、ほか kohaku/yuzu）を指摘 → sango（UI 主役を青緑へ）、kasumi（無彩色寄りへ）、hyoga（flat 化・氷青）、seiji（翡翠寄り）、tsutsuji（bordered・桃紫）、ruri（青紫の瑠璃）、yuzu（オリーブ金）を差別化。最近接ペアは 0.047 → 0.059 以上。既存人気テーマ（Solarized/One/GitHub/Quiet Light）との最近接は構文 0.106 以上で酷似なし。
 - 2026-12-22 P4: README（自動生成のテーマ一覧＋パレット一覧画像）、CHANGELOG、icon.png（20 テーマのスウォッチ）、`vsce package` で `.vsix`（約 150KB）作成を確認。`previews/` は vsix に含めない。
 - 2026-12-22 最終検証: 20 テーマすべて Hard 全通過・Soft 16/16（HC の noon/sumi は Soft 37/36 件も全通過）、`npm test` 13/13、`vsce package` OK（27 ファイル 約 150KB）、最近接ペア 0.066 以上、既存人気テーマとの最近接は構文 0.106 以上。最終の差別化微調整（kasumi: スレート accent、hyoga: 青緑寄りの氷白、dune: 灰緑 primary）を反映。
+- 2026-12-22 公開: main に push（7a9024f）。ユーザーが自身の VS Code にインストール（`code --install-extension`）。**ユーザーが全 20 テーマを実機で確認し「全て OK」と承認**（P1-04 / P3-04 完了）。残タスクは GitHub Release（v0.1.0 + .vsix）の作成のみ。
 - 2026-12-22 ユーザー決定: 公開先は GitHub のこのリポジトリ（origin: shibuiwilliam/vscode-themes）。
 - 2026-12-22 ユーザー指示: プロジェクト名 Hiyori で確定、テーマ数を 12 → 20 に拡大。カタログに #13〜#20 を追加し、P2 を 4 バッチ（A〜D）に再編。
 
@@ -172,7 +173,6 @@ P0 ──→ P1 ──(人間承認ゲート)──→ P2-A → P2-B → P2-C �
 ### 未決事項（ユーザー確認が必要）
 
 - publisher 名（P0-01。現在は仮の `hiyori-themes`。GitHub Releases の .vsix 配布だけなら変更不要）
-- 実機での目視確認（P1-04 / P3-04）と、結果に基づく微調整
 - commit / push / Release 作成の go（P4-04）
 - テーマの表示名・日本語/英語どちらを主にするか
 - ダークテーマを将来も一切作らないか（現状は作らない前提）
