@@ -1,0 +1,96 @@
+{
+  "id": "ichigo",
+  "name": "Hiyori Ichigo Light",
+  "tags": {
+    "temperature": "tinted",
+    "tint": "pink",
+    "accent": "strawberry red",
+    "saturation": "vivid",
+    "contrast": "standard",
+    "chrome": "flat",
+    "style": "pop",
+    "tone": "bright"
+  },
+  "neutral": {
+    "bg0": "#FFF1F4",
+    "bg1": "#F9E3E7",
+    "bg2": "#F2DBDF",
+    "bg3": "#EBD3D7",
+    "border": "#DCBAC0",
+    "fg0": "#2D1C22",
+    "fg1": "#5F444E",
+    "fg2": "#8C727B",
+    "comment": "#705A5E"
+  },
+  "accent": {
+    "primary": "#C4042C",
+    "secondary": "#2B4EA7",
+    "onPrimary": "#FFFFFF",
+    "text": "#BA0329"
+  },
+  "status": {
+    "error": "#6E0447",
+    "warning": "#8E5300",
+    "info": "#0465AF",
+    "success": "#057836"
+  },
+  "syntax": {
+    "keyword": "#BA0329",
+    "string": "#056641",
+    "number": "#782EAA",
+    "function": "#3655CD",
+    "type": "#2F6B12",
+    "variable": "#2D1C22",
+    "constant": "#00468C",
+    "property": "#03698F",
+    "operator": "#7D415F",
+    "tag": "#B12083",
+    "attribute": "#895404",
+    "regex": "#A34A00",
+    "escape": "#903D8B",
+    "decorator": "#456B02",
+    "punctuation": "#5B464E",
+    "invalid": "#6E0447"
+  },
+  "diff": {
+    "added": "#007132",
+    "removed": "#740449",
+    "modified": "#0465AF"
+  },
+  "terminal": {
+    "black": "#2D1C22",
+    "red": "#A70324",
+    "green": "#035D28",
+    "yellow": "#886602",
+    "blue": "#285CC2",
+    "magenta": "#8A299E",
+    "cyan": "#02646D",
+    "white": "#736469",
+    "brightBlack": "#554148",
+    "brightRed": "#8A021C",
+    "brightGreen": "#024B1F",
+    "brightYellow": "#705301",
+    "brightBlue": "#1545A2",
+    "brightMagenta": "#6D177E",
+    "brightCyan": "#024C52",
+    "brightWhite": "#625458"
+  },
+  "bands": {
+    "statusBar": {
+      "bg": "#A70324",
+      "fg": "#FFFFFF"
+    },
+    "activityBar": {
+      "bg": "#8A021C",
+      "fg": "#FFFFFF"
+    },
+    "titleBar": {
+      "bg": "#B80328",
+      "fg": "#FFFFFF"
+    }
+  },
+  "fontStyles": {
+    "keyword": "bold",
+    "comment": "italic"
+  }
+}

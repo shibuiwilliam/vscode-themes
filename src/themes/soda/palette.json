@@ -1,0 +1,26 @@
+{
+  "$schema": "../../palette.schema.json",
+  "id": "soda",
+  "name": "Hiyori Soda Light",
+  "tags": { "temperature": "cool", "accent": "azure/cyan", "saturation": "vivid", "contrast": "standard", "chrome": "bordered", "style": "pop", "tone": "bright" },
+  "neutral": { "bg0": "#E4F8FD", "bg1": "#D0EEFB", "bg2": "#C6EAF8", "bg3": "#B9E2F3", "border": "#8FC0D6", "fg0": "#1A2834", "fg1": "#395061", "fg2": "#587383", "comment": "#5C6178" },
+  "accent": { "primary": "#0B6BC8", "secondary": "#C82462", "onPrimary": "#FFFFFF", "text": "#06658E" },
+  "status": { "error": "#A70119", "warning": "#855F00", "info": "#01729F", "success": "#045D33" },
+  "syntax": {
+    "keyword": "#940063", "string": "#006E5A", "number": "#B13D02", "function": "#00688F",
+    "type": "#4F3A94", "variable": "#1A2834", "constant": "#B9334B", "property": "#2F63A8",
+    "operator": "#36586E", "tag": "#953490", "attribute": "#586000", "regex": "#02712B",
+    "escape": "#965802", "decorator": "#7A2FB0", "punctuation": "#3E4A51", "invalid": "#A70119"
+  },
+  "diff": { "added": "#004A27", "removed": "#BE3045", "modified": "#00688F" },
+  "terminal": {
+    "black": "#1A2834", "red": "#A70119", "green": "#045D33", "yellow": "#855F00", "blue": "#0A62B0", "magenta": "#9E0163", "cyan": "#0A6E84", "white": "#7A8F9C",
+    "brightBlack": "#395061", "brightRed": "#810010", "brightGreen": "#02522D", "brightYellow": "#704A03", "brightBlue": "#08508F", "brightMagenta": "#750248", "brightCyan": "#07586B", "brightWhite": "#4D6777"
+  },
+  "bands": {
+    "titleBar": { "bg": "#0B6BC8", "fg": "#FFFFFF" },
+    "statusBar": { "bg": "#0A3270", "fg": "#FFFFFF" },
+    "activityBar": { "bg": "#B0187F", "fg": "#FFFFFF" }
+  },
+  "fontStyles": { "keyword": "bold", "comment": "italic" }
+}

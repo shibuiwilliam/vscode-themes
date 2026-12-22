@@ -1,7 +1,16 @@
 // Palette roles -> VS Code workbench `colors`. Shared by every theme.
-import { withAlpha as A, mix } from '../../scripts/lib/color.mjs';
+import { withAlpha as A, mix, contrast } from '../../scripts/lib/color.mjs';
 
 const CLEAR = '#00000000';
+
+// Remote indicator on a colored status band: darken the band color until white text reaches 4.5:1.
+function remoteBg(bg) {
+  for (let t = 0.3; t <= 0.8; t += 0.05) {
+    const c = mix(bg, '#000000', t);
+    if (contrast('#FFFFFF', c) >= 4.5) return c;
+  }
+  return mix(bg, '#000000', 0.8);
+}
 
 export function workbench(p) {
   const { neutral: n, accent, status: s, syntax: x, diff: d } = p;
@@ -538,6 +547,60 @@ export function workbench(p) {
     BrightBlue: 'brightBlue', BrightMagenta: 'brightMagenta', BrightCyan: 'brightCyan', BrightWhite: 'brightWhite',
   };
   for (const [vs, key] of Object.entries(ansi)) colors[`terminal.ansi${vs}`] = p.terminal[key];
+
+  // ---- pop series: saturated chrome bands (optional)
+  const b = p.bands ?? {};
+  if (b.statusBar) {
+    const { bg, fg } = b.statusBar;
+    Object.assign(colors, {
+      'statusBar.background': bg,
+      'statusBar.foreground': fg,
+      'statusBar.border': CLEAR,
+      'statusBar.noFolderBackground': bg,
+      'statusBar.noFolderForeground': fg,
+      'statusBarItem.hoverBackground': A(fg, 0.18),
+      'statusBarItem.activeBackground': A(fg, 0.28),
+      'statusBarItem.remoteBackground': remoteBg(bg),
+      'statusBarItem.remoteForeground': '#FFFFFF',
+      'statusBarItem.prominentBackground': mix(bg, '#000000', 0.2),
+      'statusBarItem.prominentForeground': fg,
+    });
+  }
+  if (b.titleBar) {
+    const { bg, fg } = b.titleBar;
+    Object.assign(colors, {
+      'titleBar.activeBackground': bg,
+      'titleBar.activeForeground': fg,
+      'titleBar.inactiveBackground': bg,
+      'titleBar.inactiveForeground': mix(fg, bg, 0.3),
+      'titleBar.border': CLEAR,
+      'menubar.selectionBackground': A(fg, 0.2),
+      'menubar.selectionForeground': fg,
+      'commandCenter.background': A(fg, 0.14),
+      'commandCenter.foreground': fg,
+      'commandCenter.border': A(fg, 0.35),
+      'commandCenter.activeBackground': A(fg, 0.24),
+      'commandCenter.activeForeground': fg,
+      'commandCenter.inactiveForeground': mix(fg, bg, 0.3),
+      'commandCenter.inactiveBorder': A(fg, 0.2),
+    });
+  }
+  if (b.activityBar) {
+    const { bg, fg } = b.activityBar;
+    Object.assign(colors, {
+      'activityBar.background': bg,
+      'activityBar.foreground': fg,
+      'activityBar.inactiveForeground': mix(fg, bg, 0.35),
+      'activityBar.border': CLEAR,
+      'activityBar.activeBorder': fg,
+      'activityBar.activeFocusBorder': fg,
+      'activityBarBadge.background': fg,
+      'activityBarBadge.foreground': bg,
+      'activityBarTop.foreground': fg,
+      'activityBarTop.inactiveForeground': mix(fg, bg, 0.35),
+      'activityBarTop.activeBorder': fg,
+    });
+  }
 
   return colors;
 }

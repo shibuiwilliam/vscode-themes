@@ -55,7 +55,9 @@ export function runChecks(theme, palette, { renderedTokens = null } = {}) {
 
   // ---- brightness ("明るい")
   const lum = (k) => relLuminance(bg(k, editorBg));
-  const surfaces = ['sideBar.background', 'panel.background', 'editorGroupHeader.tabsBackground', 'statusBar.background', 'activityBar.background', 'titleBar.activeBackground'];
+  const bands = palette.bands ?? {};
+  const surfaces = [['sideBar.background'], ['panel.background'], ['editorGroupHeader.tabsBackground'], ['statusBar.background', 'statusBar'], ['activityBar.background', 'activityBar'], ['titleBar.activeBackground', 'titleBar']]
+    .filter(([, band]) => !bands[band]).map(([k]) => k);
   const edL = relLuminance(editorBg);
   hard('bright-editor', edL >= T.minBgLuminance, `editor.background luminance ${fmt(edL)} (>= ${T.minBgLuminance})`);
   for (const k of surfaces) {
@@ -63,6 +65,16 @@ export function runChecks(theme, palette, { renderedTokens = null } = {}) {
     hard(`bright-${k}`, l >= T.minSurfaceLuminance, `${k} luminance ${fmt(l)} (>= ${T.minSurfaceLuminance})`);
   }
 
+  for (const [name, band] of Object.entries(bands)) {
+    const r = contrast(band.fg, band.bg);
+    hard(`band-${name}`, r >= T.uiText, `${name} band text ${band.fg} on ${band.bg} ${fmt(r)}:1 (>= ${T.uiText})`);
+    const ch = oklchChroma(band.bg);
+    soft(`band-vivid-${name}`, ch >= 0.09, `${name} band should be saturated (OKLCH chroma ${ch.toFixed(3)}, >= 0.09)`);
+  }
+  if (palette.tags.style === 'pop') {
+    soft('pop-bright', edL >= 0.85, `pop series: editor.background luminance ${fmt(edL)} should be >= 0.85 (bright surfaces)`);
+    soft('pop-has-bands', Object.keys(bands).length >= 2, 'pop series should define at least 2 chrome bands (flashy chrome)');
+  }
   if (palette.tags.tone === 'dim') {
     soft('tone-dim-range', edL >= 0.72 && edL <= 0.82, `dim tone: editor.background luminance ${fmt(edL)} should be 0.72-0.82 (slightly darker than the bright series, still a light theme)`);
   }

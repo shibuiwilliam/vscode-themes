@@ -171,7 +171,7 @@ bright: ${ansiRow('Bright')}<br>
   </div>
   <div style="height:22px;background:${C['statusBar.background']};color:${C['statusBar.foreground']};border-top:${line('statusBar.border')};display:flex;align-items:center;font-size:12px">
     <span style="background:${C['statusBarItem.remoteBackground']};color:${C['statusBarItem.remoteForeground']};padding:0 10px;height:22px;line-height:22px">⌁ Remote</span>
-    <span style="padding:0 10px">⑂ main*</span><span style="padding:0 6px;color:${C['editorError.foreground']}">⊗ 1</span><span style="padding:0 6px;color:${C['editorWarning.foreground']}">⚠ 2</span><span style="margin-left:auto;padding:0 10px">Ln 21, Col 8 &nbsp; UTF-8 &nbsp; TypeScript</span></div>
+    <span style="padding:0 10px">⑂ main*</span><span style="padding:0 6px">⊗ 1</span><span style="padding:0 6px">⚠ 2</span><span style="margin-left:auto;padding:0 10px">Ln 21, Col 8 &nbsp; UTF-8 &nbsp; TypeScript</span></div>
 </div>`;
 
   const lower = `<div style="display:flex;gap:16px;padding:12px 16px">

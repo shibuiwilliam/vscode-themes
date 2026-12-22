@@ -2,7 +2,7 @@
   "name": "hiyori-themes",
   "displayName": "Hiyori",
   "description": "Bright, readable light color themes for VS Code in many flavors.",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "publisher": "hiyori-themes",
   "license": "Apache-2.0",
   "private": false,
@@ -52,6 +52,11 @@
         "path": "./themes/akane-color-theme.json"
       },
       {
+        "label": "Hiyori Aurora Light",
+        "uiTheme": "vs",
+        "path": "./themes/aurora-color-theme.json"
+      },
+      {
         "label": "Hiyori Budo Light",
         "uiTheme": "vs",
         "path": "./themes/budo-color-theme.json"
@@ -72,9 +77,19 @@
         "path": "./themes/hanabi-color-theme.json"
       },
       {
+        "label": "Hiyori Himawari Light",
+        "uiTheme": "vs",
+        "path": "./themes/himawari-color-theme.json"
+      },
+      {
         "label": "Hiyori Hyoga Light",
         "uiTheme": "vs",
         "path": "./themes/hyoga-color-theme.json"
+      },
+      {
+        "label": "Hiyori Ichigo Light",
+        "uiTheme": "vs",
+        "path": "./themes/ichigo-color-theme.json"
       },
       {
         "label": "Hiyori Ishi Light",
@@ -92,6 +107,11 @@
         "path": "./themes/kasumi-color-theme.json"
       },
       {
+        "label": "Hiyori Kingyo Light",
+        "uiTheme": "vs",
+        "path": "./themes/kingyo-color-theme.json"
+      },
+      {
         "label": "Hiyori Kinmokusei Light",
         "uiTheme": "vs",
         "path": "./themes/kinmokusei-color-theme.json"
@@ -102,6 +122,11 @@
         "path": "./themes/kohaku-color-theme.json"
       },
       {
+        "label": "Hiyori Kujaku Light",
+        "uiTheme": "vs",
+        "path": "./themes/kujaku-color-theme.json"
+      },
+      {
         "label": "Hiyori Kuri Light",
         "uiTheme": "vs",
         "path": "./themes/kuri-color-theme.json"
@@ -110,6 +135,21 @@
         "label": "Hiyori Matcha Light",
         "uiTheme": "vs",
         "path": "./themes/matcha-color-theme.json"
+      },
+      {
+        "label": "Hiyori Melon Light",
+        "uiTheme": "vs",
+        "path": "./themes/melon-color-theme.json"
+      },
+      {
+        "label": "Hiyori Mikan Light",
+        "uiTheme": "vs",
+        "path": "./themes/mikan-color-theme.json"
+      },
+      {
+        "label": "Hiyori Neon Light",
+        "uiTheme": "vs",
+        "path": "./themes/neon-color-theme.json"
       },
       {
         "label": "Hiyori Noon Light",
@@ -152,6 +192,11 @@
         "path": "./themes/snow-color-theme.json"
       },
       {
+        "label": "Hiyori Soda Light",
+        "uiTheme": "vs",
+        "path": "./themes/soda-color-theme.json"
+      },
+      {
         "label": "Hiyori Sorairo Light",
         "uiTheme": "vs",
         "path": "./themes/sorairo-color-theme.json"
@@ -160,6 +205,11 @@
         "label": "Hiyori Sumi Light",
         "uiTheme": "vs",
         "path": "./themes/sumi-color-theme.json"
+      },
+      {
+        "label": "Hiyori Sumire Light",
+        "uiTheme": "vs",
+        "path": "./themes/sumire-color-theme.json"
       },
       {
         "label": "Hiyori Tsubaki Light",

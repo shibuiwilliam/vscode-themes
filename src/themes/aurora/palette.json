@@ -1,0 +1,17 @@
+{
+  "id": "aurora",
+  "name": "Hiyori Aurora Light",
+  "tags": { "temperature": "tinted", "tint": "green-teal", "accent": "aurora green + violet", "saturation": "vivid", "contrast": "standard", "chrome": "bordered", "style": "pop", "tone": "bright" },
+  "neutral": { "bg0": "#F4FFFB", "bg1": "#E9F8F3", "bg2": "#DDF1EC", "bg3": "#D0E8E3", "border": "#B0D2CC", "fg0": "#18302F", "fg1": "#3A5659", "fg2": "#667F83", "comment": "#4F696F" },
+  "accent": { "primary": "#6B36D2", "secondary": "#0A5C94", "onPrimary": "#FFFFFF", "text": "#5B2DB8" },
+  "status": { "error": "#A70324", "warning": "#8D5E05", "info": "#1F68BC", "success": "#02633C" },
+  "syntax": { "keyword": "#6C13A9", "string": "#2A5BD7", "number": "#B24A00", "function": "#0B7A3E", "type": "#0A5F8C", "variable": "#18302F", "constant": "#9C1D52", "property": "#2F5F78", "operator": "#5E5F8A", "tag": "#A52392", "attribute": "#594D00", "regex": "#46690A", "escape": "#00747A", "decorator": "#5449D0", "punctuation": "#2F4C50", "invalid": "#A70324" },
+  "diff": { "added": "#0F7A40", "removed": "#CB2D35", "modified": "#1F68BC" },
+  "terminal": { "black": "#18302F", "red": "#A70324", "green": "#02633C", "yellow": "#836D03", "blue": "#1F68BC", "magenta": "#913797", "cyan": "#065D6D", "white": "#667F83", "brightBlack": "#3A5659", "brightRed": "#C92E3B", "brightGreen": "#027E47", "brightYellow": "#5F4F01", "brightBlue": "#465EC4", "brightMagenta": "#AB1D72", "brightCyan": "#056965", "brightWhite": "#7D9296" },
+  "bands": {
+    "titleBar": { "bg": "#19C98A", "fg": "#04281D" },
+    "activityBar": { "bg": "#085F96", "fg": "#FFFFFF" },
+    "statusBar": { "bg": "#6B36D2", "fg": "#FFFFFF" }
+  },
+  "fontStyles": { "keyword": "bold", "decorator": "italic" }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "sumire",
+  "name": "Hiyori Sumire Light",
+  "tags": {
+    "temperature": "tinted",
+    "tint": "violet",
+    "accent": "violet/lime",
+    "saturation": "vivid",
+    "contrast": "standard",
+    "chrome": "flat",
+    "style": "pop",
+    "tone": "bright"
+  },
+  "neutral": {
+    "bg0": "#F8F2FF",
+    "bg1": "#EDE6F8",
+    "bg2": "#E4DCEF",
+    "bg3": "#DAD2E5",
+    "border": "#C3B8D3",
+    "fg0": "#241E2E",
+    "fg1": "#4F4A5B",
+    "fg2": "#7A7488",
+    "comment": "#675F80"
+  },
+  "accent": {
+    "primary": "#7326C8",
+    "secondary": "#B8208A",
+    "onPrimary": "#FFFFFF",
+    "text": "#6928B0"
+  },
+  "status": {
+    "error": "#B8104A",
+    "warning": "#965C00",
+    "info": "#2954CA",
+    "success": "#2A7414"
+  },
+  "syntax": {
+    "keyword": "#B8208A",
+    "string": "#2F7000",
+    "number": "#2459D6",
+    "function": "#B8380E",
+    "type": "#05575C",
+    "variable": "#241E2E",
+    "constant": "#6C2CB4",
+    "property": "#4A5A6E",
+    "operator": "#4A3F66",
+    "tag": "#3A3FA8",
+    "attribute": "#8A5A00",
+    "regex": "#047258",
+    "escape": "#AC2856",
+    "decorator": "#0B6E7F",
+    "punctuation": "#403A4C",
+    "invalid": "#B8104A"
+  },
+  "diff": {
+    "added": "#2A7414",
+    "removed": "#C8283A",
+    "modified": "#14589A"
+  },
+  "terminal": {
+    "black": "#241E2E",
+    "red": "#C21F4A",
+    "green": "#0A5E30",
+    "yellow": "#876500",
+    "blue": "#2954CA",
+    "magenta": "#B8208A",
+    "cyan": "#05575C",
+    "white": "#6B6578",
+    "brightBlack": "#4F4A5B",
+    "brightRed": "#A8142A",
+    "brightGreen": "#1E5A0A",
+    "brightYellow": "#7A5A00",
+    "brightBlue": "#1E3FA8",
+    "brightMagenta": "#8E1068",
+    "brightCyan": "#033A3E",
+    "brightWhite": "#57516A"
+  },
+  "bands": {
+    "titleBar": {
+      "bg": "#6E22C8",
+      "fg": "#FFFFFF"
+    },
+    "activityBar": {
+      "bg": "#4A0E8C",
+      "fg": "#FFFFFF"
+    },
+    "statusBar": {
+      "bg": "#9CD610",
+      "fg": "#1E1A2A"
+    }
+  },
+  "fontStyles": {
+    "keyword": "bold",
+    "comment": "italic"
+  }
+}

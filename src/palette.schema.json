@@ -21,6 +21,7 @@
         "saturation": { "enum": ["muted", "standard", "vivid"] },
         "contrast": { "enum": ["soft", "standard", "high"] },
         "chrome": { "enum": ["flat", "bordered"] },
+        "style": { "enum": ["classic", "pop"], "description": "Optional. 'pop' = the flashy series: bright surfaces + vivid colors + colored chrome bands (see `bands`). Default 'classic'." },
         "tone": { "enum": ["bright", "dim"], "description": "Optional. 'dim' = the slightly darker, vivid series (editor.background relative luminance 0.72-0.82). Default 'bright'." }
       }
     },
@@ -118,6 +119,16 @@
         "brightWhite": { "$ref": "#/definitions/color" }
       }
     },
+    "bands": {
+      "type": "object",
+      "description": "Optional (pop series). Saturated chrome bands for the status bar, title bar and activity bar. Each band: bg (fill), fg (text/icons, >= 4.5:1 on bg). The brightness Hard check does not apply to a band's own surface.",
+      "additionalProperties": false,
+      "properties": {
+        "statusBar": { "$ref": "#/definitions/band" },
+        "titleBar": { "$ref": "#/definitions/band" },
+        "activityBar": { "$ref": "#/definitions/band" }
+      }
+    },
     "fontStyles": {
       "type": "object",
       "description": "Optional per-role font style. Allowed roles: comment, keyword, type, function, tag, decorator, constant, property. Values: '', 'italic', 'bold', 'bold italic'. Default: comment italic, all others none.",
@@ -125,6 +136,15 @@
     }
   },
   "definitions": {
+    "band": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["bg", "fg"],
+      "properties": {
+        "bg": { "$ref": "#/definitions/color" },
+        "fg": { "$ref": "#/definitions/color" }
+      }
+    },
     "color": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" }
   }
 }

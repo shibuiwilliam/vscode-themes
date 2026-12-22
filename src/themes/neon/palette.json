@@ -1,0 +1,95 @@
+{
+  "id": "neon",
+  "name": "Hiyori Neon Light",
+  "tags": {
+    "temperature": "neutral",
+    "accent": "hot pink + cyan",
+    "saturation": "vivid",
+    "contrast": "standard",
+    "chrome": "flat",
+    "style": "pop",
+    "tone": "bright"
+  },
+  "neutral": {
+    "bg0": "#F6F9FF",
+    "bg1": "#e6edfb",
+    "bg2": "#dae3f6",
+    "bg3": "#ced9f1",
+    "border": "#afbedf",
+    "fg0": "#1f243f",
+    "fg1": "#404663",
+    "fg2": "#686d86",
+    "comment": "#78614f"
+  },
+  "accent": {
+    "primary": "#d8006d",
+    "secondary": "#047f94",
+    "onPrimary": "#FFFFFF",
+    "text": "#bf005f"
+  },
+  "status": {
+    "error": "#861118",
+    "warning": "#855904",
+    "info": "#036e8b",
+    "success": "#0a7e3a"
+  },
+  "syntax": {
+    "keyword": "#b20369",
+    "string": "#026337",
+    "number": "#9a5500",
+    "function": "#0258be",
+    "type": "#5a20ab",
+    "variable": "#1f243f",
+    "constant": "#9d2bae",
+    "property": "#03697b",
+    "operator": "#4b435a",
+    "tag": "#b00727",
+    "attribute": "#02715d",
+    "regex": "#536f04",
+    "escape": "#7d2e94",
+    "decorator": "#983f4e",
+    "punctuation": "#453f50",
+    "invalid": "#861118"
+  },
+  "diff": {
+    "added": "#036639",
+    "removed": "#af2938",
+    "modified": "#006c97"
+  },
+  "terminal": {
+    "black": "#1f243f",
+    "red": "#93021e",
+    "green": "#02703f",
+    "yellow": "#7c6702",
+    "blue": "#284eb5",
+    "magenta": "#a7016d",
+    "cyan": "#00707d",
+    "white": "#746e81",
+    "brightBlack": "#453e55",
+    "brightRed": "#770116",
+    "brightGreen": "#005725",
+    "brightYellow": "#654702",
+    "brightBlue": "#1639a6",
+    "brightMagenta": "#8b025a",
+    "brightCyan": "#005b65",
+    "brightWhite": "#666072"
+  },
+  "bands": {
+    "titleBar": {
+      "bg": "#d40363",
+      "fg": "#FFFFFF"
+    },
+    "statusBar": {
+      "bg": "#027493",
+      "fg": "#FFFFFF"
+    },
+    "activityBar": {
+      "bg": "#31156d",
+      "fg": "#FFFFFF"
+    }
+  },
+  "fontStyles": {
+    "comment": "italic",
+    "keyword": "bold"
+  }
+}

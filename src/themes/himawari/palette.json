@@ -1,0 +1,98 @@
+{
+  "id": "himawari",
+  "name": "Hiyori Himawari Light",
+  "tags": {
+    "temperature": "tinted",
+    "tint": "yellow",
+    "accent": "sunflower yellow + navy",
+    "saturation": "vivid",
+    "contrast": "standard",
+    "chrome": "bordered",
+    "style": "pop",
+    "tone": "bright"
+  },
+  "neutral": {
+    "bg0": "#FFFDE8",
+    "bg1": "#F9F6DC",
+    "bg2": "#F2ECCE",
+    "bg3": "#EAE2C1",
+    "border": "#D4CBA6",
+    "fg0": "#252E4B",
+    "fg1": "#3C4760",
+    "fg2": "#647289",
+    "comment": "#4F6379"
+  },
+  "accent": {
+    "primary": "#FFC700",
+    "secondary": "#1B2C86",
+    "onPrimary": "#1A1A33",
+    "text": "#1B3199"
+  },
+  "status": {
+    "error": "#D12F49",
+    "warning": "#6F5500",
+    "info": "#036BB9",
+    "success": "#02703F"
+  },
+  "syntax": {
+    "keyword": "#113197",
+    "string": "#02703F",
+    "function": "#0370A6",
+    "type": "#7A1162",
+    "variable": "#252E4B",
+    "constant": "#B01F63",
+    "property": "#3F5A8C",
+    "operator": "#424D63",
+    "tag": "#BA293B",
+    "attribute": "#685000",
+    "regex": "#036B5D",
+    "escape": "#076B8A",
+    "decorator": "#5D4FB9",
+    "punctuation": "#363A45",
+    "invalid": "#C0152F",
+    "number": "#C33C00"
+  },
+  "diff": {
+    "added": "#1E6B35",
+    "removed": "#CF3048",
+    "modified": "#1F5FC4"
+  },
+  "terminal": {
+    "black": "#252E4B",
+    "red": "#C42B33",
+    "green": "#127048",
+    "yellow": "#6B5000",
+    "blue": "#1A4FB0",
+    "magenta": "#8E2A8E",
+    "cyan": "#0A6A75",
+    "white": "#6B7280",
+    "brightBlack": "#3C4760",
+    "brightRed": "#9C1C2A",
+    "brightGreen": "#14522A",
+    "brightYellow": "#5C4400",
+    "brightBlue": "#113197",
+    "brightMagenta": "#771E77",
+    "brightCyan": "#07525B",
+    "brightWhite": "#5E6573"
+  },
+  "bands": {
+    "statusBar": {
+      "bg": "#FFC700",
+      "fg": "#1A1A33"
+    },
+    "titleBar": {
+      "bg": "#1B2C86",
+      "fg": "#FFFFFF"
+    },
+    "activityBar": {
+      "bg": "#13205F",
+      "fg": "#FFFFFF"
+    }
+  },
+  "fontStyles": {
+    "keyword": "bold",
+    "comment": "italic",
+    "type": "",
+    "function": ""
+  }
+}

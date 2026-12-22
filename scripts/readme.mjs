@@ -24,7 +24,7 @@ const tagLabel = { temperature: { neutral: 'ニュートラル', warm: '暖色',
 const rows = listSlugs().map((slug) => {
   const { palette: p } = loadPalette(slug);
   const t = p.tags;
-  return `| **${p.name.replace(/^Hiyori /, '')}**<br/>\`${slug}\` | ${conceptOf(slug)} | ${t.tone === 'dim' ? 'やや暗め / ' : ''}${tagLabel.temperature[t.temperature]} / ${tagLabel.saturation[t.saturation]} / ${tagLabel.contrast[t.contrast]} / ${t.chrome === 'flat' ? 'フラット' : '罫線'} | [UI](previews/${slug}-ui.png) · [Code](previews/${slug}-code1.png) |`;
+  return `| **${p.name.replace(/^Hiyori /, '')}**<br/>\`${slug}\` | ${conceptOf(slug)} | ${t.tone === 'dim' ? 'やや暗め / ' : ''}${t.style === 'pop' ? '派手(pop) / ' : ''}${tagLabel.temperature[t.temperature]} / ${tagLabel.saturation[t.saturation]} / ${tagLabel.contrast[t.contrast]} / ${t.chrome === 'flat' ? 'フラット' : '罫線'} | [UI](previews/${slug}-ui.png) · [Code](previews/${slug}-code1.png) |`;
 });
 
 const table = [

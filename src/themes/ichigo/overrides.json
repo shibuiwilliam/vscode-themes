@@ -1,0 +1,10 @@
+{
+  "colors": {
+    "editor.selectionBackground": "#CFD8F8",
+    "editor.inactiveSelectionBackground": "#E4E8F8",
+    "editor.selectionHighlightBackground": "#DDE2F8",
+    "terminal.selectionBackground": "#CFD8F8",
+    "selection.background": "#C3CEF5",
+    "activityBar.inactiveForeground": "#E8B8C2"
+  }
+}

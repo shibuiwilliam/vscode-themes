@@ -1,0 +1,7 @@
+{
+  "colors": {
+    "titleBar.inactiveBackground": "#F0A8C8",
+    "titleBar.inactiveForeground": "#5C0F37",
+    "commandCenter.inactiveForeground": "#5C0F37"
+  }
+}
