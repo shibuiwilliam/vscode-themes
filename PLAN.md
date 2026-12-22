@@ -3,7 +3,7 @@
 進捗とタスクの**唯一の正本**。更新できるのはオーケストレーター（メインセッション）のみ。運用ルールは [CLAUDE.md](./CLAUDE.md) §6。
 
 - 最終更新: 2026-12-22
-- 現在のフェーズ: **P7 第 3 シリーズ（bright pop 10 テーマ）制作・検証完了（v0.3.0 準備済み。人間の目視確認とリリースの go 待ち）**
+- 現在のフェーズ: **P7 第 3 シリーズ（bright pop 10 テーマ）完了（v0.3.0 リリース済み・ユーザーが全テーマを実機確認して承認）**
 - プロジェクト名: **Hiyori**（確定）／ テーマ数: **40**（第 1 シリーズ 20＋第 2 シリーズ 10＋第 3 シリーズ 10）
 
 ## 1. ステータス記法
@@ -150,16 +150,16 @@
 
 | # | slug | 表示名（仮） | コンセプト | 背景シード | 主役の色 | 色帯（bands） | クローム | バッチ | 状態 |
 |---|---|---|---|---|---|---|---|---|---|
-| 31 | kingyo | Kingyo 金魚 | 金魚の朱赤。水槽の青緑を差し色に | `#FFF6EE` | 朱赤 | statusBar・activityBar（朱赤） | flat | G | human |
-| 32 | soda | Soda ソーダ | はじけるソーダの青。涼しく派手なシアン〜アジュール | `#F0FBFF` | アジュール | titleBar・statusBar（青） | bordered | G | human |
-| 33 | ichigo | Ichigo 苺 | 苺の赤とヘタの緑。可愛く派手 | `#FFF1F4` | 苺赤 | statusBar・activityBar（深い赤） | flat | G | human |
-| 34 | mikan | Mikan みかん | みかんの橙。元気でジューシー、藍の差し色 | `#FFF8E8` | 橙 | statusBar・titleBar（橙/濃橙） | bordered | G | human |
-| 35 | sumire | Sumire 菫 | 菫の紫。華やかで鮮烈、黄緑の差し色 | `#F8F2FF` | 紫 | titleBar・activityBar（紫） | flat | G | human |
-| 36 | melon | Melon メロン | 果肉のエメラルドと果皮の深緑。マゼンタの差し色 | `#F2FFF0` | エメラルド | statusBar・activityBar（緑） | bordered | H | human |
-| 37 | kujaku | Kujaku 孔雀 | 孔雀の羽の青緑とマゼンタの二色。艶やか | `#F0FCFB` | 青緑＋マゼンタ | titleBar（青緑）・statusBar（マゼンタ） | flat | H | human |
-| 38 | himawari | Himawari 向日葵 | 向日葵の黄と濃紺。コントラストの強い夏の色 | `#FFFDE8` | 黄＋濃紺 | statusBar（黄）・titleBar（濃紺） | bordered | H | human |
-| 39 | neon | Neon ネオン | ホットピンクとシアンのネオン。白地にサイバーポップ | `#FDF7FF` | ホットピンク＋シアン | titleBar（ピンク）・statusBar（シアン系の濃色） | flat | H | human |
-| 40 | aurora | Aurora オーロラ | 緑から紫へ。極光の多色グラデーション的配色 | `#F4FFFB` | 緑＋紫 | activityBar（深い青緑）・statusBar（紫） | bordered | H | human |
+| 31 | kingyo | Kingyo 金魚 | 金魚の朱赤。水槽の青緑を差し色に | `#FFF6EE` | 朱赤 | statusBar・activityBar（朱赤） | flat | G | done |
+| 32 | soda | Soda ソーダ | はじけるソーダの青。涼しく派手なシアン〜アジュール | `#F0FBFF` | アジュール | titleBar・statusBar（青） | bordered | G | done |
+| 33 | ichigo | Ichigo 苺 | 苺の赤とヘタの緑。可愛く派手 | `#FFF1F4` | 苺赤 | statusBar・activityBar（深い赤） | flat | G | done |
+| 34 | mikan | Mikan みかん | みかんの橙。元気でジューシー、藍の差し色 | `#FFF8E8` | 橙 | statusBar・titleBar（橙/濃橙） | bordered | G | done |
+| 35 | sumire | Sumire 菫 | 菫の紫。華やかで鮮烈、黄緑の差し色 | `#F8F2FF` | 紫 | titleBar・activityBar（紫） | flat | G | done |
+| 36 | melon | Melon メロン | 果肉のエメラルドと果皮の深緑。マゼンタの差し色 | `#F2FFF0` | エメラルド | statusBar・activityBar（緑） | bordered | H | done |
+| 37 | kujaku | Kujaku 孔雀 | 孔雀の羽の青緑とマゼンタの二色。艶やか | `#F0FCFB` | 青緑＋マゼンタ | titleBar（青緑）・statusBar（マゼンタ） | flat | H | done |
+| 38 | himawari | Himawari 向日葵 | 向日葵の黄と濃紺。コントラストの強い夏の色 | `#FFFDE8` | 黄＋濃紺 | statusBar（黄）・titleBar（濃紺） | bordered | H | done |
+| 39 | neon | Neon ネオン | ホットピンクとシアンのネオン。白地にサイバーポップ | `#FDF7FF` | ホットピンク＋シアン | titleBar（ピンク）・statusBar（シアン系の濃色） | flat | H | done |
+| 40 | aurora | Aurora オーロラ | 緑から紫へ。極光の多色グラデーション的配色 | `#F4FFFB` | 緑＋紫 | activityBar（深い青緑）・statusBar（紫） | bordered | H | done |
 
 進め方は第 1・第 2 シリーズと同じ（制作 → check → 独立レビュー → 修正は最大 2 往復）。バッチ G（5 体）→ バッチ H（5 体）。完了後に全 40 テーマで横断レビュー。
 
@@ -169,7 +169,7 @@
 - [x] P7-02 バッチ G 制作・レビュー・修正（kingyo, soda, ichigo, mikan, sumire）
 - [x] P7-03 バッチ H 制作・レビュー・修正（melon, kujaku, himawari, neon, aurora）
 - [x] P7-04 全 40 テーマの横断レビュー（compare）と差別化
-- [~] P7-05 README / CHANGELOG（0.3.0）/ icon、`vsce package` は完了。実機確認（ユーザー）、公開（ユーザーの go）は待ち
+- [x] P7-05 README / CHANGELOG（0.3.0）/ icon、`vsce package`、実機確認（ユーザー）、公開（main に push、GitHub Release v0.3.0）
 
 ## 5. 依存関係
 
@@ -205,6 +205,7 @@ P0 ──→ P1 ──(人間承認ゲート)──→ P2-A → P2-B → P2-C �
 - 2026-12-22 P7 第 3 シリーズ（bright pop）: ユーザー依頼で 10 テーマ追加。基盤に `tags.style`（classic/pop）と `bands`（色帯: statusBar/titleBar/activityBar、帯上の文字 4.5:1 は Hard、彩度 C ≥ 0.09 は Soft）を追加。バッチ G/H を並行制作 → 独立レビュー → 修正。結果: kingyo=PASS(3.9)、sumire=PASS(3.9)、mikan=PASS(3.9)、ichigo=PASS(3.9)、himawari=PASS(3.9)、neon=REVISE(3.6)→PASS(3.9)、soda=REVISE(3.7)×2→PASS(3.9, 修正 2 往復)、melon=REVISE(3.7)×2→PASS(4.0)、aurora=REVISE(3.7)×2→PASS(4.0)、kujaku=REVISE(3.7)→REVISE(3.6)→**例外の 3 往復目**（帯を 3 本に、string/function の分離ほか）で条件付き受け入れ（最終の再レビューは未実施。人間の目視で確認する）。全テーマ Hard 全通過・Soft 21/21（pop）。
 - 2026-12-22 P7 基盤の追加変更: ① 色帯の上の Remote 表示（`statusBarItem.remoteBackground`）は、帯色を白文字 4.5:1 になるまで自動で暗くする（`remoteBg`。明るい黄・橙・ライムの帯で Hard 失敗していたため）。② プレビューのステータスバーのエラー/警告件数を帯の文字色で描画。③ creator.md に「`overrides.json` は `{ "colors": {...} }` 形式（直書きは無視される）」を追記。
 - 2026-12-22 P7 横断検証: `compare.mjs` で最近接ペアは 0.066（ramune↔sakura、neon↔ramune、akane↔sakura）。akane↔kingyo 0.071、akane↔ichigo 0.075。既存人気テーマとの最近接は構文 0.106 以上。受け入れ時に残した懸念: melon の primary が wakaba と近い（OKLab 0.011。帯・面の黄緑・マゼンタ・構文で別物と判定）、neon の構文の色相配置が ramune と近い（帯と面で区別）、kujaku/neon/soda/aurora で帯の色配置が似る（配置を入れ替えて分離）、himawari は黄の primary が面と近いため選択・フォーカス・カーソル等を `overrides.json` で濃紺に差し替え。
+- 2026-12-22 公開: main に push（262352a）、タグ v0.3.0、GitHub Release v0.3.0（`hiyori-themes-0.3.0.vsix` 添付）。ユーザーが自身の VS Code に v0.3.0 をインストールし、**第 3 シリーズを含む全 40 テーマを実機で確認して「全て OK」と承認**（kujaku の条件付き受け入れも解消）。
 - 2026-12-22 ユーザー決定: 公開先は GitHub のこのリポジトリ（origin: shibuiwilliam/vscode-themes）。
 - 2026-12-22 ユーザー指示: プロジェクト名 Hiyori で確定、テーマ数を 12 → 20 に拡大。カタログに #13〜#20 を追加し、P2 を 4 バッチ（A〜D）に再編。
 
