@@ -3,7 +3,7 @@
 進捗とタスクの**唯一の正本**。更新できるのはオーケストレーター（メインセッション）のみ。運用ルールは [CLAUDE.md](./CLAUDE.md) §6。
 
 - 最終更新: 2026-12-22
-- 現在のフェーズ: **P4 公開（main に push 済み。人間の目視確認は完了。GitHub Release の作成のみ未実施）**
+- 現在のフェーズ: **P4 公開（v0.1.0 を GitHub Releases で公開済み。以降は保守 P5）**
 - プロジェクト名: **Hiyori**（確定）／ テーマ数: **20**
 
 ## 1. ステータス記法
@@ -80,7 +80,7 @@
 - [x] P4-01 `README.md`: コンセプト、テーマ一覧（スクリーンショット付き）、インストール方法
 - [x] P4-02 `CHANGELOG.md`、`LICENSE` 確認、アイコン作成
 - [x] P4-03 `@vscode/vsce` で `.vsix` を作成し、クリーンな VS Code でインストール確認
-- [ ] P4-04 公開: **公開先は GitHub のこのリポジトリ（`shibuiwilliam/vscode-themes`）に確定**（ユーザー決定 2026-12-22）。README + `.vsix` を GitHub Releases に添付する方針。Marketplace / Open VSX は対象外。**commit / push / Release 作成は、準備完了後にユーザーの明示的な go を得てから**行う
+- [x] P4-04 公開（GitHub Release v0.1.0 作成済み）: **公開先は GitHub のこのリポジトリ（`shibuiwilliam/vscode-themes`）に確定**（ユーザー決定 2026-12-22）。README + `.vsix` を GitHub Releases に添付する方針。Marketplace / Open VSX は対象外。**commit / push / Release 作成は、準備完了後にユーザーの明示的な go を得てから**行う
 
 ### P5 保守・拡張（任意）
 
@@ -146,7 +146,7 @@ P0 ──→ P1 ──(人間承認ゲート)──→ P2-A → P2-B → P2-C �
 - 2026-12-22 P3 横断レビュー: 全 20 パレットの横断レビューで「似すぎる 4 組」（akane/sango、sakura/tsutsuji、hyoga/kasumi/seiji、snow/ruri、ほか kohaku/yuzu）を指摘 → sango（UI 主役を青緑へ）、kasumi（無彩色寄りへ）、hyoga（flat 化・氷青）、seiji（翡翠寄り）、tsutsuji（bordered・桃紫）、ruri（青紫の瑠璃）、yuzu（オリーブ金）を差別化。最近接ペアは 0.047 → 0.059 以上。既存人気テーマ（Solarized/One/GitHub/Quiet Light）との最近接は構文 0.106 以上で酷似なし。
 - 2026-12-22 P4: README（自動生成のテーマ一覧＋パレット一覧画像）、CHANGELOG、icon.png（20 テーマのスウォッチ）、`vsce package` で `.vsix`（約 150KB）作成を確認。`previews/` は vsix に含めない。
 - 2026-12-22 最終検証: 20 テーマすべて Hard 全通過・Soft 16/16（HC の noon/sumi は Soft 37/36 件も全通過）、`npm test` 13/13、`vsce package` OK（27 ファイル 約 150KB）、最近接ペア 0.066 以上、既存人気テーマとの最近接は構文 0.106 以上。最終の差別化微調整（kasumi: スレート accent、hyoga: 青緑寄りの氷白、dune: 灰緑 primary）を反映。
-- 2026-12-22 公開: main に push（7a9024f）。ユーザーが自身の VS Code にインストール（`code --install-extension`）。**ユーザーが全 20 テーマを実機で確認し「全て OK」と承認**（P1-04 / P3-04 完了）。残タスクは GitHub Release（v0.1.0 + .vsix）の作成のみ。
+- 2026-12-22 公開: main に push（7a9024f）。ユーザーが自身の VS Code にインストール（`code --install-extension`）。**ユーザーが全 20 テーマを実機で確認し「全て OK」と承認**（P1-04 / P3-04 完了）。GitHub Release v0.1.0（`hiyori-themes-0.1.0.vsix` 添付）を作成。
 - 2026-12-22 ユーザー決定: 公開先は GitHub のこのリポジトリ（origin: shibuiwilliam/vscode-themes）。
 - 2026-12-22 ユーザー指示: プロジェクト名 Hiyori で確定、テーマ数を 12 → 20 に拡大。カタログに #13〜#20 を追加し、P2 を 4 バッチ（A〜D）に再編。
 
