@@ -1,0 +1,8 @@
+{
+  "colors": {
+    "activityBar.background": "#DCCBB3",
+    "statusBar.background": "#BFDCCD",
+    "statusBar.noFolderBackground": "#BFDCCD",
+    "statusBar.border": "#93BBA8"
+  }
+}

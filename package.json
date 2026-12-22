@@ -2,7 +2,7 @@
   "name": "hiyori-themes",
   "displayName": "Hiyori",
   "description": "Bright, readable light color themes for VS Code in many flavors.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "publisher": "hiyori-themes",
   "license": "Apache-2.0",
   "private": false,
@@ -42,9 +42,19 @@
   "contributes": {
     "themes": [
       {
+        "label": "Hiyori Aizome Light",
+        "uiTheme": "vs",
+        "path": "./themes/aizome-color-theme.json"
+      },
+      {
         "label": "Hiyori Akane Light",
         "uiTheme": "vs",
         "path": "./themes/akane-color-theme.json"
+      },
+      {
+        "label": "Hiyori Budo Light",
+        "uiTheme": "vs",
+        "path": "./themes/budo-color-theme.json"
       },
       {
         "label": "Hiyori Dune Light",
@@ -57,9 +67,24 @@
         "path": "./themes/fuji-color-theme.json"
       },
       {
+        "label": "Hiyori Hanabi Light",
+        "uiTheme": "vs",
+        "path": "./themes/hanabi-color-theme.json"
+      },
+      {
         "label": "Hiyori Hyoga Light",
         "uiTheme": "vs",
         "path": "./themes/hyoga-color-theme.json"
+      },
+      {
+        "label": "Hiyori Ishi Light",
+        "uiTheme": "vs",
+        "path": "./themes/ishi-color-theme.json"
+      },
+      {
+        "label": "Hiyori Kaede Light",
+        "uiTheme": "vs",
+        "path": "./themes/kaede-color-theme.json"
       },
       {
         "label": "Hiyori Kasumi Light",
@@ -67,9 +92,19 @@
         "path": "./themes/kasumi-color-theme.json"
       },
       {
+        "label": "Hiyori Kinmokusei Light",
+        "uiTheme": "vs",
+        "path": "./themes/kinmokusei-color-theme.json"
+      },
+      {
         "label": "Hiyori Kohaku Light",
         "uiTheme": "vs",
         "path": "./themes/kohaku-color-theme.json"
+      },
+      {
+        "label": "Hiyori Kuri Light",
+        "uiTheme": "vs",
+        "path": "./themes/kuri-color-theme.json"
       },
       {
         "label": "Hiyori Matcha Light",
@@ -107,6 +142,11 @@
         "path": "./themes/seiji-color-theme.json"
       },
       {
+        "label": "Hiyori Shinryoku Light",
+        "uiTheme": "vs",
+        "path": "./themes/shinryoku-color-theme.json"
+      },
+      {
         "label": "Hiyori Snow Light",
         "uiTheme": "vs",
         "path": "./themes/snow-color-theme.json"
@@ -122,9 +162,19 @@
         "path": "./themes/sumi-color-theme.json"
       },
       {
+        "label": "Hiyori Tsubaki Light",
+        "uiTheme": "vs",
+        "path": "./themes/tsubaki-color-theme.json"
+      },
+      {
         "label": "Hiyori Tsutsuji Light",
         "uiTheme": "vs",
         "path": "./themes/tsutsuji-color-theme.json"
+      },
+      {
+        "label": "Hiyori Umi Light",
+        "uiTheme": "vs",
+        "path": "./themes/umi-color-theme.json"
       },
       {
         "label": "Hiyori Wakaba Light",

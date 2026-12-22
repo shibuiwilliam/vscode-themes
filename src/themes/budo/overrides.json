@@ -1,0 +1,8 @@
+{
+  "colors": {
+    "editor.wordHighlightBackground": "#7D24D333",
+    "editor.wordHighlightStrongBackground": "#7D24D347",
+    "editor.wordHighlightTextBackground": "#7D24D333",
+    "editor.findMatchBorder": "#9F5102"
+  }
+}

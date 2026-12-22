@@ -1,0 +1,26 @@
+{
+  "tokenColors": [
+    {
+      "name": "Markup link (text accent)",
+      "scope": [
+        "markup.underline.link",
+        "string.other.link",
+        "meta.link.inline.markdown"
+      ],
+      "settings": {
+        "foreground": "#8A4B01",
+        "fontStyle": ""
+      }
+    }
+  ],
+  "colors": {
+    "editor.selectionBackground": "#B3580038",
+    "list.activeSelectionBackground": "#B3580038",
+    "tab.activeBorder": "#4B24B7",
+    "editorLink.activeForeground": "#4B24B7",
+    "editor.findMatchBorder": "#4B24B7",
+    "panel.background": "#E6D8B1",
+    "editorCursor.foreground": "#4B24B7",
+    "progressBar.background": "#4B24B7"
+  }
+}

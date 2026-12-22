@@ -1,0 +1,10 @@
+{
+  "colors": {
+    "editorCursor.foreground": "#A10181",
+    "editorBracketMatch.border": "#A10181",
+    "list.inactiveSelectionBackground": "#A9C6B4",
+    "list.activeSelectionBackground": "#98C2AB",
+    "panel.background": "#C8E0D1",
+    "panel.border": "#8EAE9A"
+  }
+}

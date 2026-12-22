@@ -1,0 +1,80 @@
+{
+  "$schema": "../../palette.schema.json",
+  "id": "kuri",
+  "name": "Hiyori Kuri Light",
+  "tags": {
+    "temperature": "warm",
+    "accent": "rust/teal/plum",
+    "saturation": "vivid",
+    "contrast": "standard",
+    "chrome": "bordered",
+    "tone": "dim"
+  },
+  "neutral": {
+    "bg0": "#EADDC9",
+    "bg1": "#E0D1B9",
+    "bg2": "#DCCBB3",
+    "bg3": "#D4C1A8",
+    "border": "#C2AF97",
+    "fg0": "#2B201A",
+    "fg1": "#544438",
+    "fg2": "#766558",
+    "comment": "#6A5547"
+  },
+  "accent": {
+    "primary": "#A63D02",
+    "secondary": "#056868",
+    "onPrimary": "#FFFFFF",
+    "text": "#953B01"
+  },
+  "status": {
+    "error": "#B0123A",
+    "warning": "#7D4E00",
+    "info": "#2B5FB0",
+    "success": "#0A6234"
+  },
+  "syntax": {
+    "keyword": "#953B01",
+    "string": "#03642B",
+    "number": "#A4137F",
+    "function": "#045A5E",
+    "type": "#2B3D9F",
+    "variable": "#2B201A",
+    "constant": "#5B2A86",
+    "property": "#1F5C8A",
+    "operator": "#5A4033",
+    "tag": "#9D113B",
+    "attribute": "#1F5C8A",
+    "regex": "#6D5001",
+    "escape": "#045E8C",
+    "decorator": "#902559",
+    "punctuation": "#4A3C32",
+    "invalid": "#B0123A"
+  },
+  "diff": {
+    "added": "#0A6234",
+    "removed": "#B0123A",
+    "modified": "#2750A2"
+  },
+  "terminal": {
+    "black": "#2B201A",
+    "red": "#B0123A",
+    "green": "#0A6234",
+    "yellow": "#6D5001",
+    "blue": "#2B3D9F",
+    "magenta": "#A4137F",
+    "cyan": "#056868",
+    "white": "#6E6054",
+    "brightBlack": "#5C4E44",
+    "brightRed": "#8A0F2F",
+    "brightGreen": "#064D26",
+    "brightYellow": "#4F3700",
+    "brightBlue": "#1D2A80",
+    "brightMagenta": "#70185D",
+    "brightCyan": "#034E4E",
+    "brightWhite": "#7C6D61"
+  },
+  "fontStyles": {
+    "keyword": "bold"
+  }
+}

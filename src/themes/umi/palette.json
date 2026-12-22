@@ -1,0 +1,81 @@
+{
+  "id": "umi",
+  "name": "Hiyori Umi Light",
+  "tags": {
+    "temperature": "tinted",
+    "tint": "aqua",
+    "accent": "cobalt/turquoise",
+    "saturation": "vivid",
+    "contrast": "standard",
+    "chrome": "bordered",
+    "tone": "dim"
+  },
+  "neutral": {
+    "bg0": "#D0E5E8",
+    "bg1": "#C6DDE3",
+    "bg2": "#BCD5DC",
+    "bg3": "#B2CCD4",
+    "border": "#90B1BD",
+    "fg0": "#0E1D24",
+    "fg1": "#2C434F",
+    "fg2": "#465F6A",
+    "comment": "#675478"
+  },
+  "accent": {
+    "primary": "#0A4FE0",
+    "text": "#0E49BC",
+    "secondary": "#057176",
+    "onPrimary": "#FFFFFF"
+  },
+  "status": {
+    "error": "#7F0027",
+    "warning": "#735103",
+    "info": "#035798",
+    "success": "#006943"
+  },
+  "syntax": {
+    "keyword": "#153BB7",
+    "string": "#00672D",
+    "number": "#A02F08",
+    "function": "#035F61",
+    "type": "#632895",
+    "variable": "#0E1D24",
+    "constant": "#620F56",
+    "property": "#144D6E",
+    "operator": "#344A54",
+    "tag": "#A80E4B",
+    "attribute": "#545703",
+    "regex": "#486300",
+    "escape": "#8A2B6E",
+    "decorator": "#295A95",
+    "punctuation": "#3A4F58",
+    "invalid": "#7F0027"
+  },
+  "diff": {
+    "added": "#006943",
+    "removed": "#89002A",
+    "modified": "#735103"
+  },
+  "terminal": {
+    "black": "#0E1D24",
+    "red": "#7F0027",
+    "green": "#006943",
+    "yellow": "#735103",
+    "blue": "#0A46B9",
+    "magenta": "#762288",
+    "cyan": "#016569",
+    "white": "#3C4B4E",
+    "brightBlack": "#30464D",
+    "brightRed": "#69001E",
+    "brightGreen": "#015636",
+    "brightYellow": "#624800",
+    "brightBlue": "#033BA6",
+    "brightMagenta": "#6D177E",
+    "brightCyan": "#04585C",
+    "brightWhite": "#223134"
+  },
+  "fontStyles": {
+    "keyword": "bold",
+    "comment": "italic"
+  }
+}

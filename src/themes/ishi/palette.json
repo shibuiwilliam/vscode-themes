@@ -1,0 +1,80 @@
+{
+  "id": "ishi",
+  "name": "Hiyori Ishi Light",
+  "tags": {
+    "temperature": "neutral",
+    "accent": "multi (rainbow)",
+    "saturation": "vivid",
+    "contrast": "standard",
+    "chrome": "bordered",
+    "tone": "dim"
+  },
+  "neutral": {
+    "bg0": "#E6E8EB",
+    "bg1": "#D9DBDD",
+    "bg2": "#CECFD2",
+    "bg3": "#C2C4C7",
+    "border": "#84868A",
+    "fg0": "#181B1F",
+    "fg1": "#404248",
+    "fg2": "#616368",
+    "comment": "#5A6068"
+  },
+  "accent": {
+    "primary": "#3555E5",
+    "secondary": "#AA0389",
+    "onPrimary": "#FFFFFF",
+    "text": "#243BBB"
+  },
+  "status": {
+    "error": "#B3112D",
+    "warning": "#694E00",
+    "info": "#035798",
+    "success": "#046E30"
+  },
+  "syntax": {
+    "keyword": "#6A0FA8",
+    "string": "#046337",
+    "number": "#923F00",
+    "function": "#045E9B",
+    "type": "#095F7A",
+    "variable": "#181B1F",
+    "constant": "#7C0118",
+    "property": "#2F52A8",
+    "operator": "#383D48",
+    "tag": "#9E0067",
+    "attribute": "#01574F",
+    "regex": "#495B01",
+    "escape": "#A11C4E",
+    "decorator": "#8A1F7A",
+    "punctuation": "#35383E",
+    "invalid": "#9D0221"
+  },
+  "diff": {
+    "added": "#035D28",
+    "removed": "#BA0329",
+    "modified": "#0060A6"
+  },
+  "terminal": {
+    "black": "#181B1F",
+    "red": "#9E0117",
+    "green": "#034D2A",
+    "yellow": "#716400",
+    "blue": "#025DC9",
+    "magenta": "#93158E",
+    "cyan": "#035E63",
+    "white": "#67696C",
+    "brightBlack": "#404248",
+    "brightRed": "#85021A",
+    "brightGreen": "#003614",
+    "brightYellow": "#614900",
+    "brightBlue": "#003FB4",
+    "brightMagenta": "#780074",
+    "brightCyan": "#02494D",
+    "brightWhite": "#46484B"
+  },
+  "fontStyles": {
+    "keyword": "bold",
+    "comment": "italic"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "hanabi",
+  "name": "Hiyori Hanabi Light",
+  "tags": {
+    "temperature": "neutral",
+    "accent": "magenta/cyan/gold",
+    "saturation": "vivid",
+    "contrast": "standard",
+    "chrome": "flat",
+    "tone": "dim"
+  },
+  "neutral": {
+    "bg0": "#E5E5F2",
+    "bg1": "#D7D7E9",
+    "bg2": "#CFCFE3",
+    "bg3": "#C6C7DC",
+    "border": "#AEAECA",
+    "fg0": "#171626",
+    "fg1": "#404057",
+    "fg2": "#666680",
+    "comment": "#5E5A60"
+  },
+  "accent": {
+    "primary": "#B3047F",
+    "secondary": "#03919D",
+    "onPrimary": "#FFFFFF",
+    "text": "#86016B"
+  },
+  "status": {
+    "error": "#BA0329",
+    "warning": "#7A4A00",
+    "info": "#025DA1",
+    "success": "#015D2D"
+  },
+  "syntax": {
+    "keyword": "#A9047C",
+    "string": "#12663A",
+    "number": "#7A5600",
+    "function": "#006478",
+    "type": "#2E1C96",
+    "variable": "#171626",
+    "constant": "#8A0038",
+    "property": "#1358A8",
+    "operator": "#6A2E8C",
+    "tag": "#B0183A",
+    "attribute": "#3A4AC8",
+    "regex": "#1C5A80",
+    "escape": "#5E36C4",
+    "decorator": "#4A6300",
+    "punctuation": "#3B3B4A",
+    "invalid": "#A70119"
+  },
+  "diff": {
+    "added": "#015D2D",
+    "removed": "#BA0329",
+    "modified": "#025DA1"
+  },
+  "terminal": {
+    "black": "#202030",
+    "red": "#BA0329",
+    "green": "#08693A",
+    "yellow": "#704A00",
+    "blue": "#1251B4",
+    "magenta": "#A9047C",
+    "cyan": "#016770",
+    "white": "#67677A",
+    "brightBlack": "#464658",
+    "brightRed": "#800119",
+    "brightGreen": "#02441C",
+    "brightYellow": "#5E3F00",
+    "brightBlue": "#00359D",
+    "brightMagenta": "#6C0080",
+    "brightCyan": "#024F56",
+    "brightWhite": "#2C2C3C"
+  },
+  "fontStyles": {
+    "keyword": "bold",
+    "comment": "italic"
+  }
+}

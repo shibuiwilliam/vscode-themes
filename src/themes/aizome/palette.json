@@ -1,0 +1,77 @@
+{
+  "id": "aizome",
+  "name": "Hiyori Aizome Light",
+  "tags": {
+    "temperature": "cool",
+    "accent": "indigo (藍) / vermilion / yamabuki",
+    "saturation": "vivid",
+    "contrast": "standard",
+    "chrome": "flat",
+    "tone": "dim"
+  },
+  "neutral": {
+    "bg0": "#DAE2F1",
+    "bg1": "#c7d3e8",
+    "bg2": "#bbc8df",
+    "bg3": "#aebdd7",
+    "border": "#8f9fbb",
+    "fg0": "#0e1626",
+    "fg1": "#303d58",
+    "fg2": "#4b5b77",
+    "comment": "#525c69"
+  },
+  "accent": {
+    "primary": "#0e47ca",
+    "secondary": "#af2f09"
+  },
+  "status": {
+    "error": "#800119",
+    "warning": "#705104",
+    "info": "#045c93",
+    "success": "#016035"
+  },
+  "syntax": {
+    "keyword": "#891901",
+    "string": "#005d34",
+    "number": "#6f5103",
+    "function": "#0641c3",
+    "type": "#045c82",
+    "variable": "#0e1626",
+    "constant": "#6e067c",
+    "property": "#37458e",
+    "operator": "#30445d",
+    "tag": "#a61047",
+    "attribute": "#04585c",
+    "regex": "#931a77",
+    "escape": "#813d02",
+    "decorator": "#5633a3",
+    "punctuation": "#363e4b",
+    "invalid": "#a70119"
+  },
+  "diff": {
+    "added": "#016035",
+    "removed": "#b00a1d",
+    "modified": "#1157a4"
+  },
+  "terminal": {
+    "black": "#141a29",
+    "red": "#8a0016",
+    "green": "#00563c",
+    "yellow": "#7b5f03",
+    "blue": "#114cbf",
+    "magenta": "#842a8b",
+    "cyan": "#02646d",
+    "white": "#6a7587",
+    "brightBlack": "#3c485e",
+    "brightRed": "#6e0210",
+    "brightGreen": "#015122",
+    "brightYellow": "#694902",
+    "brightBlue": "#0830a5",
+    "brightMagenta": "#6b0972",
+    "brightCyan": "#024c52",
+    "brightWhite": "#5C6A80"
+  },
+  "fontStyles": {
+    "keyword": "bold"
+  }
+}

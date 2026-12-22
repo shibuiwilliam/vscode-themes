@@ -1,0 +1,80 @@
+{
+  "id": "kinmokusei",
+  "name": "Hiyori Kinmokusei Light",
+  "tags": {
+    "temperature": "tinted",
+    "tint": "golden-yellow",
+    "accent": "orange-gold",
+    "saturation": "vivid",
+    "contrast": "standard",
+    "chrome": "bordered",
+    "tone": "dim"
+  },
+  "neutral": {
+    "bg0": "#EDDFB4",
+    "bg1": "#E4D3A6",
+    "bg2": "#DBC794",
+    "bg3": "#D3BE8B",
+    "border": "#AA8D5C",
+    "fg0": "#191928",
+    "fg1": "#404057",
+    "fg2": "#595B74",
+    "comment": "#5A555F"
+  },
+  "accent": {
+    "primary": "#B35800",
+    "text": "#8A4B01",
+    "secondary": "#4B24B7",
+    "onPrimary": "#FFFFFF"
+  },
+  "status": {
+    "error": "#B30046",
+    "warning": "#6E5800",
+    "info": "#0159AE",
+    "success": "#095717"
+  },
+  "syntax": {
+    "keyword": "#5914AC",
+    "string": "#036639",
+    "number": "#924000",
+    "function": "#0052B4",
+    "type": "#6C1565",
+    "variable": "#191928",
+    "constant": "#00597B",
+    "property": "#31447D",
+    "operator": "#493A2D",
+    "tag": "#A8002F",
+    "attribute": "#414716",
+    "regex": "#00616C",
+    "escape": "#971C65",
+    "decorator": "#704B00",
+    "punctuation": "#333440",
+    "invalid": "#B30046"
+  },
+  "diff": {
+    "added": "#095717",
+    "removed": "#B30442",
+    "modified": "#1E55A4"
+  },
+  "terminal": {
+    "black": "#191928",
+    "red": "#B80049",
+    "green": "#004E20",
+    "yellow": "#775801",
+    "blue": "#174EBA",
+    "magenta": "#82158A",
+    "cyan": "#036169",
+    "white": "#6A6350",
+    "brightBlack": "#404052",
+    "brightRed": "#C4003C",
+    "brightGreen": "#013B17",
+    "brightYellow": "#5F4600",
+    "brightBlue": "#0E30A5",
+    "brightMagenta": "#65006C",
+    "brightCyan": "#03494F",
+    "brightWhite": "#564F3D"
+  },
+  "fontStyles": {
+    "keyword": "bold"
+  }
+}

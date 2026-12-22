@@ -1,0 +1,79 @@
+{
+  "id": "kaede",
+  "name": "Hiyori Kaede Light",
+  "tags": {
+    "temperature": "warm",
+    "accent": "vermilion",
+    "saturation": "vivid",
+    "contrast": "standard",
+    "chrome": "flat",
+    "tone": "dim"
+  },
+  "neutral": {
+    "bg0": "#F0DAD4",
+    "bg1": "#e8cac3",
+    "bg2": "#e2c0b9",
+    "bg3": "#dbb8b1",
+    "border": "#c5a19a",
+    "fg0": "#2A1E1A",
+    "fg1": "#5c4840",
+    "fg2": "#78645a",
+    "comment": "#504F64"
+  },
+  "accent": {
+    "primary": "#C8340A",
+    "secondary": "#1a469d",
+    "onPrimary": "#FFFFFF",
+    "text": "#1A469D"
+  },
+  "status": {
+    "error": "#a40044",
+    "warning": "#6E5000",
+    "info": "#0859ac",
+    "success": "#02572a"
+  },
+  "syntax": {
+    "keyword": "#A02A12",
+    "string": "#015636",
+    "number": "#0B5A78",
+    "function": "#4147BC",
+    "type": "#6A1FA6",
+    "variable": "#2A1E1A",
+    "constant": "#00488A",
+    "property": "#1E3A56",
+    "operator": "#553c31",
+    "tag": "#8E0A2E",
+    "attribute": "#635300",
+    "regex": "#335E00",
+    "escape": "#7A2A9E",
+    "decorator": "#8E2F6C",
+    "punctuation": "#3f3532",
+    "invalid": "#9a0040"
+  },
+  "diff": {
+    "added": "#155003",
+    "removed": "#A80C4A",
+    "modified": "#1157a4"
+  },
+  "terminal": {
+    "black": "#2A1E1A",
+    "red": "#a5003c",
+    "green": "#015d2d",
+    "yellow": "#6f5c01",
+    "blue": "#2151af",
+    "magenta": "#7e2384",
+    "cyan": "#02646d",
+    "white": "#6F625A",
+    "brightBlack": "#51453e",
+    "brightRed": "#92002e",
+    "brightGreen": "#014a23",
+    "brightYellow": "#694e00",
+    "brightBlue": "#0f3f9c",
+    "brightMagenta": "#6b0972",
+    "brightCyan": "#015259",
+    "brightWhite": "#5A4D46"
+  },
+  "fontStyles": {
+    "keyword": "bold"
+  }
+}

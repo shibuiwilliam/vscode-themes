@@ -1,0 +1,79 @@
+{
+  "id": "budo",
+  "name": "Hiyori Budo Light",
+  "tags": {
+    "temperature": "tinted",
+    "tint": "violet",
+    "accent": "purple/lime/orange",
+    "saturation": "vivid",
+    "contrast": "standard",
+    "chrome": "bordered",
+    "tone": "dim"
+  },
+  "neutral": {
+    "bg0": "#E7DEEE",
+    "bg1": "#E0D5E8",
+    "bg2": "#D8CDE1",
+    "bg3": "#D1C4DB",
+    "border": "#BAACC7",
+    "fg0": "#191221",
+    "fg1": "#473D54",
+    "fg2": "#685E76",
+    "comment": "#5F5573"
+  },
+  "accent": {
+    "primary": "#7D24D3",
+    "secondary": "#9F5102",
+    "text": "#6A08BA"
+  },
+  "status": {
+    "error": "#B50328",
+    "warning": "#774A03",
+    "info": "#0256A9",
+    "success": "#015636"
+  },
+  "syntax": {
+    "keyword": "#670FA8",
+    "string": "#315D02",
+    "number": "#A23102",
+    "function": "#0055B9",
+    "type": "#016451",
+    "variable": "#191221",
+    "constant": "#7E0064",
+    "property": "#024E6E",
+    "operator": "#463E4F",
+    "tag": "#A30166",
+    "attribute": "#045F76",
+    "regex": "#82338F",
+    "escape": "#A20845",
+    "decorator": "#3552BC",
+    "punctuation": "#41394A",
+    "invalid": "#B50328"
+  },
+  "diff": {
+    "added": "#00672D",
+    "removed": "#BA0329",
+    "modified": "#025DA1"
+  },
+  "terminal": {
+    "black": "#1E1726",
+    "red": "#980029",
+    "green": "#005725",
+    "yellow": "#736304",
+    "blue": "#084FBA",
+    "magenta": "#8D0289",
+    "cyan": "#02646D",
+    "white": "#675F71",
+    "brightBlack": "#4B4455",
+    "brightRed": "#6D001B",
+    "brightGreen": "#013B17",
+    "brightYellow": "#4C3F00",
+    "brightBlue": "#003482",
+    "brightMagenta": "#5F015C",
+    "brightCyan": "#044349",
+    "brightWhite": "#312A3A"
+  },
+  "fontStyles": {
+    "keyword": "bold"
+  }
+}

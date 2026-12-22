@@ -63,6 +63,10 @@ export function runChecks(theme, palette, { renderedTokens = null } = {}) {
     hard(`bright-${k}`, l >= T.minSurfaceLuminance, `${k} luminance ${fmt(l)} (>= ${T.minSurfaceLuminance})`);
   }
 
+  if (palette.tags.tone === 'dim') {
+    soft('tone-dim-range', edL >= 0.72 && edL <= 0.82, `dim tone: editor.background luminance ${fmt(edL)} should be 0.72-0.82 (slightly darker than the bright series, still a light theme)`);
+  }
+
   // ---- body text
   const fg = bg('editor.foreground', editorBg);
   const fgRatio = contrast(fg, editorBg);
@@ -218,7 +222,7 @@ export function runChecks(theme, palette, { renderedTokens = null } = {}) {
   soft('core-cvd', cvdClose.length === 0, cvdClose.length ? `indistinguishable under color-vision simulation (< ${T.cvdDistance}): ${[...new Set(cvdClose)].join(', ')}` : `core roles stay distinct under protan/deutan (>= ${T.cvdDistance})`);
 
   // Roles that commonly sit next to each other in real code (structure vs annotation, keys vs keywords, tags vs types).
-  const ADJACENT = [['comment', 'punctuation'], ['comment', 'operator'], ['tag', 'type'], ['tag', 'keyword'], ['property', 'keyword'], ['property', 'decorator'], ['property', 'variable'], ['attribute', 'string'], ['attribute', 'number'], ['attribute', 'tag'], ['decorator', 'keyword'], ['function', 'regex'], ['constant', 'decorator'], ['type', 'tag'], ['string', 'escape']];
+  const ADJACENT = [['comment', 'punctuation'], ['comment', 'operator'], ['tag', 'type'], ['tag', 'keyword'], ['property', 'keyword'], ['property', 'decorator'], ['property', 'variable'], ['attribute', 'string'], ['attribute', 'number'], ['attribute', 'tag'], ['decorator', 'keyword'], ['function', 'regex'], ['constant', 'decorator'], ['type', 'tag'], ['string', 'escape'], ['property', 'string'], ['property', 'function'], ['tag', 'attribute']];
   const roleColor = (r) => (r === 'comment' ? palette.neutral.comment : palette.syntax[r]);
   const adjDist = (a, b) => Math.min(oklabDistance(roleColor(a), roleColor(b)) * 1, ...CVD_KINDS.map((k) => oklabDistance(simulateCvd(roleColor(a), k), simulateCvd(roleColor(b), k)) * (T.adjacentDistance / T.adjacentCvdDistance)));
   const adjClose = ADJACENT.map(([a, b]) => [a, b, adjDist(a, b)]).filter(([, , d]) => d < T.adjacentDistance);

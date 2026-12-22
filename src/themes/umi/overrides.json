@@ -1,0 +1,13 @@
+{
+  "colors": {
+    "statusBar.background": "#AECEE2",
+    "statusBar.noFolderBackground": "#AECEE2",
+    "tab.activeBackground": "#DAECEF",
+    "tab.activeBorder": "#0A4FE0",
+    "editor.lineHighlightBackground": "#BFD8DF",
+    "activityBarBadge.background": "#C23A14",
+    "activityBarBadge.foreground": "#FFFFFF",
+    "list.focusOutline": "#0A4FE0",
+    "editor.selectionHighlightBorder": "#0A4FE066"
+  }
+}

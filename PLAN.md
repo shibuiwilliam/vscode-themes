@@ -3,7 +3,7 @@
 進捗とタスクの**唯一の正本**。更新できるのはオーケストレーター（メインセッション）のみ。運用ルールは [CLAUDE.md](./CLAUDE.md) §6。
 
 - 最終更新: 2026-12-22
-- 現在のフェーズ: **P4 公開（v0.1.0 を GitHub Releases で公開済み。以降は保守 P5）**
+- 現在のフェーズ: **P6 第 2 シリーズ（dim vivid 10 テーマ）制作・検証完了（v0.2.0 準備済み。実機確認とリリースの go 待ち）**
 - プロジェクト名: **Hiyori**（確定）／ テーマ数: **20**
 
 ## 1. ステータス記法
@@ -117,6 +117,33 @@
 
 進行ログ（テーマごとの往復回数・check/レビュー結果の要約）は §6 に追記する。
 
+### 第 2 シリーズ「dim vivid」カタログ（2026-12-22 追加、10 テーマ）
+
+背景はやや暗め（相対輝度 0.72〜0.82、`tags.tone: dim`）、彩度は vivid、コントラストは standard。ダークテーマではない。
+
+| # | slug | 表示名（仮） | コンセプト | 背景シード | 温度 | アクセント | クローム | バッチ | 状態 |
+|---|---|---|---|---|---|---|---|---|---|
+| 21 | kaede | Kaede 楓 | 夕暮れの紅葉。朱赤を主役に深緑と藍で締める | `#EEDED4` | warm(桃ベージュ) | 朱赤 | flat | E | done（ユーザー実機確認待ち） |
+| 22 | kinmokusei | Kinmokusei 金木犀 | 金橙の花の香る秋。金・橙に深い青紫の対比 | `#EAE1BD` | tinted(黄金) | 橙金 | bordered | E | done（ユーザー実機確認待ち） |
+| 23 | shinryoku | Shinryoku 新緑 | 雨上がりの新緑。鮮烈なエメラルドにマゼンタと琥珀 | `#D9E5D4` | tinted(緑) | エメラルド | flat | E | done（ユーザー実機確認待ち） |
+| 24 | umi | Umi 海 | 浅い海。コバルトとターコイズに珊瑚の差し色 | `#D0E5E8` | tinted(水色) | コバルト/ターコイズ | bordered | E | done（ユーザー実機確認待ち） |
+| 25 | aizome | Aizome 藍染 | 藍染の布のような青み。深い藍に朱と山吹 | `#DAE2F1` | cool | 藍 | flat | E | done（ユーザー実機確認待ち） |
+| 26 | budo | Budo 葡萄 | 熟した葡萄。鮮やかな紫にライムと橙 | `#E7DEEE` | tinted(紫) | 紫 | bordered | F | done（ユーザー実機確認待ち） |
+| 27 | hanabi | Hanabi 花火 | 夜空の余韻の淡い青灰に、マゼンタ・シアン・金の花火 | `#E0E0EE` | neutral(冷灰) | マゼンタ/シアン/金 | flat | F | done（ユーザー実機確認待ち） |
+| 28 | kuri | Kuri 栗 | 栗の渋皮色。錆朱と青緑と梅紫の深いコクのある色 | `#EBE0D3` | warm(茶) | 錆朱 | bordered | F | done（ユーザー実機確認待ち） |
+| 29 | tsubaki | Tsubaki 椿 | 椿の深紅。クリムゾンに常盤緑とシアン | `#EDDDDF` | tinted(薔薇灰) | クリムゾン | flat | F | done（ユーザー実機確認待ち） |
+| 30 | ishi | Ishi 石 | 中立の石灰色に、虹色のビビッドなアクセント（ポップ） | `#DFE1E4` | neutral | 多色 | bordered | F | done（ユーザー実機確認待ち） |
+
+進め方は第 1 シリーズと同じ（制作 → check → 独立レビュー → 修正）。バッチ E（5 体: kaede, kinmokusei, shinryoku, umi, aizome）→ バッチ F（5 体: budo, hanabi, kuri, tsubaki, ishi）。レビュー指摘の既知パターンは `docs/agents/creator.md` に織り込み済み。完了後に全 30 テーマで `compare.mjs` による横断レビューを行う。
+
+### P6 第 2 シリーズ（dim vivid 10 テーマ）
+
+- [x] P6-01 基盤: `tags.tone`（bright/dim）をスキーマに追加、check に dim の輝度レンジ（Soft）、README の表示
+- [x] P6-02 バッチ E 制作・レビュー・修正
+- [x] P6-03 バッチ F 制作・レビュー・修正
+- [x] P6-04 全 30 テーマの横断レビュー（compare、似すぎ/穴）と差別化
+- [ ] P6-05 README / CHANGELOG（0.2.0）/ icon の更新、`vsce package`、実機確認（ユーザー）、公開（ユーザーの go）
+
 ## 5. 依存関係
 
 ```
@@ -147,6 +174,7 @@ P0 ──→ P1 ──(人間承認ゲート)──→ P2-A → P2-B → P2-C �
 - 2026-12-22 P4: README（自動生成のテーマ一覧＋パレット一覧画像）、CHANGELOG、icon.png（20 テーマのスウォッチ）、`vsce package` で `.vsix`（約 150KB）作成を確認。`previews/` は vsix に含めない。
 - 2026-12-22 最終検証: 20 テーマすべて Hard 全通過・Soft 16/16（HC の noon/sumi は Soft 37/36 件も全通過）、`npm test` 13/13、`vsce package` OK（27 ファイル 約 150KB）、最近接ペア 0.066 以上、既存人気テーマとの最近接は構文 0.106 以上。最終の差別化微調整（kasumi: スレート accent、hyoga: 青緑寄りの氷白、dune: 灰緑 primary）を反映。
 - 2026-12-22 公開: main に push（7a9024f）。ユーザーが自身の VS Code にインストール（`code --install-extension`）。**ユーザーが全 20 テーマを実機で確認し「全て OK」と承認**（P1-04 / P3-04 完了）。GitHub Release v0.1.0（`hiyori-themes-0.1.0.vsix` 添付）を作成。
+- 2026-12-22 P6 第 2 シリーズ（dim vivid）: ユーザー依頼で 10 テーマ追加。基盤に `tags.tone` と `accent.text` を追加。バッチ E/F を並行制作 → 独立レビュー → 修正。初回平均 3.3〜3.9（PASS: umi, budo, tsubaki, hanabi 修正後, kuri 修正後。規定 2 往復で受け入れ: kaede, kinmokusei, shinryoku, aizome, ishi）。dim の構造的制約（背景輝度 0.72〜0.82 で現在行上 4.5:1 → 構文色は暗い宝石色、暖色は暗いと茶に見える）を `accent.text` と UI 塗り面で補う設計に。全 30 テーマ Hard 全通過・Soft 全通過、最近接ペア 0.066 以上。
 - 2026-12-22 ユーザー決定: 公開先は GitHub のこのリポジトリ（origin: shibuiwilliam/vscode-themes）。
 - 2026-12-22 ユーザー指示: プロジェクト名 Hiyori で確定、テーマ数を 12 → 20 に拡大。カタログに #13〜#20 を追加し、P2 を 4 バッチ（A〜D）に再編。
 

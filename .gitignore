@@ -2,3 +2,4 @@ node_modules/
 *.vsix
 previews/*.html
 .DS_Store
+.vscode/

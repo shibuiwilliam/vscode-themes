@@ -7,6 +7,7 @@ export function workbench(p) {
   const { neutral: n, accent, status: s, syntax: x, diff: d } = p;
   const primary = accent.primary;
   const onPrimary = accent.onPrimary ?? '#FFFFFF';
+  const textAccent = accent.text ?? primary; // accent used as text on surfaces (links, match highlights)
   const bordered = p.tags.chrome === 'bordered';
   // In "flat" chrome, surfaces are separated by background steps; dividers stay very faint.
   const edge = bordered ? n.border : A(n.border, 0.45);
@@ -41,7 +42,7 @@ export function workbench(p) {
     'toolbar.activeBackground': A(n.fg0, 0.14),
 
     // ---- text
-    'textLink.foreground': primary,
+    'textLink.foreground': textAccent,
     'textLink.activeForeground': accent.secondary,
     'textPreformat.foreground': x.string,
     'textPreformat.background': n.bg2,
@@ -99,8 +100,8 @@ export function workbench(p) {
     'list.focusBackground': listActive,
     'list.focusForeground': n.fg0,
     'list.focusOutline': primary,
-    'list.highlightForeground': primary,
-    'list.focusHighlightForeground': primary,
+    'list.highlightForeground': textAccent,
+    'list.focusHighlightForeground': textAccent,
     'list.errorForeground': s.error,
     'list.warningForeground': s.warning,
     'list.invalidItemForeground': s.error,
@@ -152,7 +153,7 @@ export function workbench(p) {
     'editor.linkedEditingBackground': A(primary, 0.1),
     'editor.snippetTabstopHighlightBackground': A(primary, 0.14),
     'editor.snippetFinalTabstopHighlightBorder': primary,
-    'editorLink.activeForeground': primary,
+    'editorLink.activeForeground': textAccent,
     'editorWhitespace.foreground': A(n.fg2, 0.45),
     'editorIndentGuide.background1': A(n.border, 0.8),
     'editorIndentGuide.activeBackground1': n.fg2,
@@ -217,8 +218,8 @@ export function workbench(p) {
     'editorSuggestWidget.foreground': n.fg0,
     'editorSuggestWidget.selectedForeground': n.fg0,
     'editorSuggestWidget.selectedBackground': listActive,
-    'editorSuggestWidget.highlightForeground': primary,
-    'editorSuggestWidget.focusHighlightForeground': primary,
+    'editorSuggestWidget.highlightForeground': textAccent,
+    'editorSuggestWidget.focusHighlightForeground': textAccent,
     'editorSuggestWidgetStatus.foreground': n.fg1,
     'editorHoverWidget.background': n.bg1,
     'editorHoverWidget.foreground': n.fg0,
@@ -389,7 +390,7 @@ export function workbench(p) {
     'notificationCenterHeader.background': n.bg2,
     'notificationCenterHeader.foreground': n.fg0,
     'notificationToast.border': edgeStrong,
-    'notificationLink.foreground': primary,
+    'notificationLink.foreground': textAccent,
     'notificationsErrorIcon.foreground': s.error,
     'notificationsWarningIcon.foreground': s.warning,
     'notificationsInfoIcon.foreground': s.info,
@@ -402,7 +403,7 @@ export function workbench(p) {
     'quickInputList.focusBackground': listActive,
     'quickInputList.focusForeground': n.fg0,
     'quickInputList.focusIconForeground': n.fg0,
-    'pickerGroup.foreground': primary,
+    'pickerGroup.foreground': textAccent,
     'pickerGroup.border': edgeStrong,
     'keybindingLabel.background': n.bg2,
     'keybindingLabel.foreground': n.fg0,

@@ -1,0 +1,15 @@
+{
+  "colors": {
+    "editor.selectionBackground": "#C6E8F0",
+    "editor.inactiveSelectionBackground": "#D9E8EB",
+    "editor.selectionHighlightBackground": "#D0E6EA",
+    "terminal.selectionBackground": "#C6E8F0",
+    "terminal.inactiveSelectionBackground": "#D9E8EB",
+    "selection.background": "#8FCFDE",
+    "diffEditor.removedTextBackground": "#B3122052",
+    "diffEditor.removedLineBackground": "#B3122030",
+    "editorCursor.foreground": "#016F82",
+    "terminalCursor.foreground": "#016F82",
+    "progressBar.background": "#016F82"
+  }
+}

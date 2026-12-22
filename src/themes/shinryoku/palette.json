@@ -1,0 +1,80 @@
+{
+  "id": "shinryoku",
+  "name": "Hiyori Shinryoku Light",
+  "tags": {
+    "temperature": "tinted",
+    "tint": "green",
+    "accent": "emerald/magenta/amber",
+    "saturation": "vivid",
+    "contrast": "standard",
+    "chrome": "flat",
+    "tone": "dim"
+  },
+  "neutral": {
+    "bg0": "#d1e6d9",
+    "bg1": "#c1daca",
+    "bg2": "#b4d0bf",
+    "bg3": "#a9c6b4",
+    "border": "#8eae9a",
+    "fg0": "#0f1e18",
+    "fg1": "#31453c",
+    "fg2": "#496156",
+    "comment": "#4A5E44"
+  },
+  "accent": {
+    "primary": "#02764C",
+    "text": "#026644",
+    "secondary": "#a10181"
+  },
+  "status": {
+    "error": "#8a021c",
+    "warning": "#735103",
+    "info": "#025da1",
+    "success": "#006943"
+  },
+  "syntax": {
+    "keyword": "#7C0262",
+    "string": "#045A78",
+    "number": "#8d3d02",
+    "function": "#0e4ec8",
+    "type": "#045639",
+    "variable": "#0f1e18",
+    "constant": "#862A9E",
+    "property": "#6F4A00",
+    "operator": "#394640",
+    "tag": "#a50b25",
+    "attribute": "#075F5F",
+    "regex": "#285E0E",
+    "escape": "#9E244F",
+    "decorator": "#2B3FB0",
+    "punctuation": "#353d39",
+    "invalid": "#a30008"
+  },
+  "diff": {
+    "added": "#006943",
+    "removed": "#80011d",
+    "modified": "#795300"
+  },
+  "terminal": {
+    "black": "#19251f",
+    "red": "#8a021c",
+    "green": "#03663e",
+    "yellow": "#704e03",
+    "blue": "#194cb1",
+    "magenta": "#99007a",
+    "cyan": "#055b63",
+    "white": "#596760",
+    "brightBlack": "#34413a",
+    "brightRed": "#6e0114",
+    "brightGreen": "#025030",
+    "brightYellow": "#583d01",
+    "brightBlue": "#063a9e",
+    "brightMagenta": "#7e0064",
+    "brightCyan": "#03494f",
+    "brightWhite": "#414a46"
+  },
+  "fontStyles": {
+    "keyword": "bold",
+    "comment": "italic"
+  }
+}

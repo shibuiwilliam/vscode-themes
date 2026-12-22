@@ -1,0 +1,81 @@
+{
+  "id": "tsubaki",
+  "name": "Hiyori Tsubaki Light",
+  "tags": {
+    "temperature": "tinted",
+    "tint": "rose-gray",
+    "accent": "crimson",
+    "saturation": "vivid",
+    "contrast": "standard",
+    "chrome": "flat",
+    "tone": "dim"
+  },
+  "neutral": {
+    "bg0": "#f1dfe2",
+    "bg1": "#ead2d5",
+    "bg2": "#e5cbce",
+    "bg3": "#ddc3c6",
+    "border": "#c6a8ac",
+    "fg0": "#1e1214",
+    "fg1": "#49383a",
+    "fg2": "#735c5f",
+    "comment": "#755d67"
+  },
+  "accent": {
+    "primary": "#b80049",
+    "secondary": "#016f82",
+    "onPrimary": "#FFFFFF",
+    "text": "#9b003c"
+  },
+  "status": {
+    "error": "#bb0a10",
+    "warning": "#655904",
+    "info": "#015493",
+    "success": "#056a3b"
+  },
+  "syntax": {
+    "keyword": "#8c0036",
+    "string": "#04614d",
+    "number": "#795501",
+    "function": "#055e7b",
+    "type": "#2239a1",
+    "variable": "#1e1214",
+    "constant": "#932b83",
+    "property": "#4f4b9d",
+    "operator": "#513c3f",
+    "tag": "#562c8b",
+    "attribute": "#864737",
+    "regex": "#516003",
+    "escape": "#03464c",
+    "decorator": "#981c00",
+    "punctuation": "#574144",
+    "invalid": "#93021e"
+  },
+  "diff": {
+    "added": "#045445",
+    "removed": "#b31220",
+    "modified": "#1b589e"
+  },
+  "terminal": {
+    "black": "#2a1e1f",
+    "red": "#bb061e",
+    "green": "#045d33",
+    "yellow": "#685b04",
+    "blue": "#094bae",
+    "magenta": "#891579",
+    "cyan": "#066370",
+    "white": "#6e5f61",
+    "brightBlack": "#4c3e40",
+    "brightRed": "#80011d",
+    "brightGreen": "#024b1f",
+    "brightYellow": "#553e00",
+    "brightBlue": "#03328f",
+    "brightMagenta": "#6a005d",
+    "brightCyan": "#044b55",
+    "brightWhite": "#867e7f"
+  },
+  "fontStyles": {
+    "keyword": "bold",
+    "comment": "italic"
+  }
+}

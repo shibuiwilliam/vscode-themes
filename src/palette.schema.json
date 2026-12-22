@@ -20,7 +20,8 @@
         "accent": { "type": "string", "description": "Accent family label, free text (e.g. 'indigo/vermilion')." },
         "saturation": { "enum": ["muted", "standard", "vivid"] },
         "contrast": { "enum": ["soft", "standard", "high"] },
-        "chrome": { "enum": ["flat", "bordered"] }
+        "chrome": { "enum": ["flat", "bordered"] },
+        "tone": { "enum": ["bright", "dim"], "description": "Optional. 'dim' = the slightly darker, vivid series (editor.background relative luminance 0.72-0.82). Default 'bright'." }
       }
     },
     "neutral": {
@@ -46,7 +47,8 @@
       "properties": {
         "primary": { "$ref": "#/definitions/color", "description": "Focus, links, buttons, active indicators. >= 3:1 on bg0, and onPrimary text >= 4.5:1 on it." },
         "secondary": { "$ref": "#/definitions/color", "description": "Secondary highlights (link hover, secondary badges)." },
-        "onPrimary": { "$ref": "#/definitions/color", "description": "Text on accent.primary. Default #FFFFFF." }
+        "onPrimary": { "$ref": "#/definitions/color", "description": "Text on accent.primary. Default #FFFFFF." },
+        "text": { "$ref": "#/definitions/color", "description": "Optional. Accent used AS TEXT (links, list match highlight, picker group) on surfaces; must be >= 4.5:1 on bg0/bg1. Default accent.primary. Lets dim/vivid themes use a bright primary for buttons and bars." }
       }
     },
     "status": {

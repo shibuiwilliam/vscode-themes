@@ -1,0 +1,20 @@
+{
+  "colors": {
+    "editorCursor.foreground": "#00899A",
+    "terminalCursor.foreground": "#00899A",
+    "progressBar.background": "#00899A",
+    "scrollbarSlider.hoverBackground": "#00899A80",
+    "scrollbarSlider.activeBackground": "#00899AB3",
+    "tab.activeBorder": "#00899A",
+    "editorBracketMatch.border": "#A67C00",
+    "editorBracketMatch.background": "#A67C0024",
+    "editorOverviewRuler.bracketMatchForeground": "#A67C00",
+    "activityBarBadge.background": "#007886",
+    "activityBarBadge.foreground": "#FFFFFF",
+    "badge.background": "#007886",
+    "badge.foreground": "#FFFFFF",
+    "editor.findMatchBorder": "#A67C00",
+    "editor.findMatchHighlightBorder": "#A67C0099",
+    "editorOverviewRuler.findMatchForeground": "#A67C00"
+  }
+}

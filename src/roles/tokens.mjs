@@ -48,7 +48,7 @@ export function tokens(p) {
     rule('Markup heading', ['markup.heading', 'markup.heading entity.name', 'entity.name.section.markdown', 'punctuation.definition.heading'], x.function, 'bold'),
     rule('Markup bold', ['markup.bold', 'punctuation.definition.bold'], n.fg0, 'bold'),
     rule('Markup italic', ['markup.italic', 'punctuation.definition.italic'], n.fg0, 'italic'),
-    rule('Markup link', ['markup.underline.link', 'string.other.link', 'meta.link.inline.markdown'], p.accent.primary),
+    rule('Markup link', ['markup.underline.link', 'string.other.link', 'meta.link.inline.markdown'], p.accent.text ?? p.accent.primary),
     rule('Markup link text', ['string.other.link.title.markdown', 'string.other.link.description.markdown', 'meta.link.reference.def.markdown'], x.string),
     rule('Markup code', ['markup.inline.raw', 'markup.fenced_code.block', 'markup.raw'], x.string),
     rule('Markup quote', ['markup.quote', 'punctuation.definition.quote.begin'], n.fg1, 'italic'),

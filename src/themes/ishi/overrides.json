@@ -1,0 +1,15 @@
+{
+  "colors": {
+    "activityBar.activeBorder": "#AA0389",
+    "progressBar.background": "#AA0389",
+    "editorCursor.foreground": "#AA0389",
+    "activityBarBadge.background": "#AA0389",
+    "activityBarBadge.foreground": "#FFFFFF",
+    "editorBracketHighlight.foreground1": "#6A0FA8",
+    "editorBracketHighlight.foreground2": "#045E9B",
+    "editorBracketHighlight.foreground3": "#046337",
+    "editorBracketHighlight.foreground4": "#923F00",
+    "editorBracketHighlight.foreground5": "#9E0067",
+    "editorBracketHighlight.foreground6": "#095F7A"
+  }
+}
