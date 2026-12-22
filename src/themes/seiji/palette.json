@@ -1,0 +1,77 @@
+{
+  "id": "seiji",
+  "name": "Hiyori Seiji Light",
+  "tags": {
+    "temperature": "tinted",
+    "tint": "celadon / blue-green",
+    "accent": "jade green-teal",
+    "saturation": "muted",
+    "contrast": "standard",
+    "chrome": "bordered"
+  },
+  "neutral": {
+    "bg0": "#eff9f3",
+    "bg1": "#e3f0e9",
+    "bg2": "#d8e6de",
+    "bg3": "#cfddd5",
+    "border": "#b7c9bf",
+    "fg0": "#202f2d",
+    "fg1": "#41514f",
+    "fg2": "#647573",
+    "comment": "#626652"
+  },
+  "accent": {
+    "primary": "#0E6B52",
+    "secondary": "#0B5340"
+  },
+  "status": {
+    "error": "#B0204A",
+    "warning": "#8A5A00",
+    "info": "#2266a4",
+    "success": "#0A6B3C"
+  },
+  "syntax": {
+    "keyword": "#2D4A78",
+    "string": "#7A5A0A",
+    "number": "#2863ab",
+    "function": "#02736e",
+    "type": "#1a5929",
+    "variable": "#202f2d",
+    "constant": "#a94344",
+    "property": "#315265",
+    "operator": "#405456",
+    "tag": "#a0491a",
+    "attribute": "#684d92",
+    "regex": "#0a6e88",
+    "escape": "#a2426d",
+    "decorator": "#864a81",
+    "punctuation": "#414a49",
+    "invalid": "#B0204A"
+  },
+  "diff": {
+    "added": "#0A6B3C",
+    "removed": "#b63a3f",
+    "modified": "#8A5A00"
+  },
+  "terminal": {
+    "black": "#202f2d",
+    "red": "#c0343a",
+    "green": "#0A6B3C",
+    "yellow": "#735000",
+    "blue": "#2e64a6",
+    "magenta": "#823774",
+    "cyan": "#057176",
+    "white": "#7B8886",
+    "brightBlack": "#41514f",
+    "brightRed": "#a51e24",
+    "brightGreen": "#1C7A4A",
+    "brightYellow": "#8F6208",
+    "brightBlue": "#0b4c92",
+    "brightMagenta": "#6f2563",
+    "brightCyan": "#04585c",
+    "brightWhite": "#596664"
+  },
+  "fontStyles": {
+    "keyword": "bold"
+  }
+}

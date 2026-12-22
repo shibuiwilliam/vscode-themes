@@ -1,0 +1,77 @@
+{
+  "id": "kohaku",
+  "name": "Hiyori Kohaku Light",
+  "tags": {
+    "temperature": "warm",
+    "accent": "amber/brown（橙〜茶）",
+    "saturation": "standard",
+    "contrast": "standard",
+    "chrome": "bordered"
+  },
+  "neutral": {
+    "bg0": "#FAEED2",
+    "bg1": "#F4E4C3",
+    "bg2": "#EDDBB7",
+    "bg3": "#E5D1AA",
+    "border": "#C7AD82",
+    "fg0": "#2D2118",
+    "fg1": "#594A3C",
+    "fg2": "#7F7261",
+    "comment": "#71604A"
+  },
+  "accent": {
+    "primary": "#9E4C03",
+    "secondary": "#7B3702"
+  },
+  "status": {
+    "error": "#990019",
+    "warning": "#816002",
+    "info": "#0F68A2",
+    "success": "#1A7244"
+  },
+  "syntax": {
+    "keyword": "#6E4600",
+    "string": "#03642B",
+    "number": "#9F366C",
+    "function": "#275EAE",
+    "type": "#642D6D",
+    "variable": "#2D2118",
+    "constant": "#02646D",
+    "property": "#335166",
+    "operator": "#524536",
+    "tag": "#9D3725",
+    "attribute": "#5054AE",
+    "regex": "#646101",
+    "escape": "#036961",
+    "decorator": "#65407A",
+    "punctuation": "#5A544E",
+    "invalid": "#9E001A"
+  },
+  "diff": {
+    "added": "#005725",
+    "removed": "#B92846",
+    "modified": "#32669A"
+  },
+  "terminal": {
+    "black": "#2D2118",
+    "red": "#A7001C",
+    "green": "#1A7244",
+    "yellow": "#826401",
+    "blue": "#2A61B1",
+    "magenta": "#7F387A",
+    "cyan": "#076B6F",
+    "white": "#8F8476",
+    "brightBlack": "#544B41",
+    "brightRed": "#720211",
+    "brightGreen": "#085023",
+    "brightYellow": "#6C4C02",
+    "brightBlue": "#174F9E",
+    "brightMagenta": "#6C2768",
+    "brightCyan": "#04585C",
+    "brightWhite": "#6A6257"
+  },
+  "fontStyles": {
+    "keyword": "bold",
+    "comment": "italic"
+  }
+}

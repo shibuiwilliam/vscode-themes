@@ -1,0 +1,73 @@
+{
+  "id": "dune",
+  "name": "Hiyori Dune Light",
+  "tags": {
+    "temperature": "warm",
+    "accent": "terracotta/sage",
+    "saturation": "muted",
+    "contrast": "soft",
+    "chrome": "flat"
+  },
+  "neutral": {
+    "bg0": "#F5EFE6",
+    "bg1": "#EEE2D5",
+    "bg2": "#E5D7CC",
+    "bg3": "#DBCDC3",
+    "border": "#CBBAAD",
+    "fg0": "#4A3D35",
+    "fg1": "#5F524A",
+    "fg2": "#84786F",
+    "comment": "#5B635C"
+  },
+  "accent": {
+    "primary": "#456F4E",
+    "secondary": "#9C4525"
+  },
+  "status": {
+    "error": "#A1112A",
+    "warning": "#7D5E07",
+    "info": "#326893",
+    "success": "#397247"
+  },
+  "syntax": {
+    "keyword": "#8C2713",
+    "string": "#0E653F",
+    "number": "#6C6002",
+    "function": "#366298",
+    "type": "#115D65",
+    "variable": "#4A3D35",
+    "constant": "#78497F",
+    "property": "#53607D",
+    "operator": "#67554A",
+    "tag": "#9C3B48",
+    "attribute": "#485716",
+    "regex": "#933F64",
+    "escape": "#0B6961",
+    "decorator": "#4E5895",
+    "punctuation": "#605554",
+    "invalid": "#A1112A"
+  },
+  "diff": {
+    "added": "#044E40",
+    "removed": "#AB3415",
+    "modified": "#326893"
+  },
+  "terminal": {
+    "black": "#4A3D35",
+    "red": "#971B1A",
+    "green": "#135B42",
+    "yellow": "#776A15",
+    "blue": "#345F95",
+    "magenta": "#7F447B",
+    "cyan": "#20696D",
+    "white": "#7A736D",
+    "brightBlack": "#5C534D",
+    "brightRed": "#8A1414",
+    "brightGreen": "#00402F",
+    "brightYellow": "#6A5E0C",
+    "brightBlue": "#234E82",
+    "brightMagenta": "#6D3369",
+    "brightCyan": "#04585C",
+    "brightWhite": "#5A544F"
+  }
+}

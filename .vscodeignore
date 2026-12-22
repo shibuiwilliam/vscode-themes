@@ -1,0 +1,14 @@
+.git/**
+.gitignore
+.vscode/**
+src/**
+scripts/**
+samples/**
+tests/**
+docs/**
+previews/**
+node_modules/**
+PLAN.md
+CLAUDE.md
+package-lock.json
+*.vsix

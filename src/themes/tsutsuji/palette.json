@@ -1,0 +1,12 @@
+{
+  "id": "tsutsuji",
+  "name": "Hiyori Tsutsuji Light",
+  "tags": { "temperature": "tinted", "tint": "magenta-pink", "accent": "magenta/purple", "saturation": "vivid", "contrast": "standard", "chrome": "bordered" },
+  "neutral": { "bg0": "#FCF3FF", "bg1": "#F8E5FE", "bg2": "#EEDBF4", "bg3": "#E5D1EB", "border": "#C5A9CD", "fg0": "#291D2A", "fg1": "#574758", "fg2": "#6F5D70", "comment": "#6A5C94" },
+  "accent": { "primary": "#A200A7", "secondary": "#8059BB" },
+  "status": { "error": "#9E020F", "warning": "#816501", "info": "#0465AF", "success": "#2E8449" },
+  "syntax": { "keyword": "#950183", "string": "#006943", "number": "#8E5300", "function": "#2C5DBD", "type": "#00707A", "variable": "#291D2A", "constant": "#4B2A9A", "property": "#4A5A70", "operator": "#574755", "tag": "#6B3FA0", "attribute": "#01628E", "regex": "#9C3A5E", "escape": "#A8353E", "decorator": "#5C6413", "punctuation": "#4A3E46", "invalid": "#9E020F" },
+  "diff": { "added": "#015C41", "removed": "#C1291B", "modified": "#2C5DBD" },
+  "terminal": { "black": "#291D2A", "red": "#9E020F", "green": "#2E7D45", "yellow": "#816501", "blue": "#2C5DBD", "magenta": "#950183", "cyan": "#036E8B", "white": "#6F5F69", "brightBlack": "#574758", "brightRed": "#C2342F", "brightGreen": "#1F6B3A", "brightYellow": "#8E5300", "brightBlue": "#1F4DA8", "brightMagenta": "#B21AA6", "brightCyan": "#025E75", "brightWhite": "#5C4D57" },
+  "fontStyles": { "keyword": "bold", "comment": "italic" }
+}

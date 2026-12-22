@@ -1,0 +1,77 @@
+{
+  "id": "yuzu",
+  "name": "Hiyori Yuzu Light",
+  "tags": {
+    "temperature": "tinted",
+    "tint": "yellow",
+    "accent": "orange/amber",
+    "saturation": "vivid",
+    "contrast": "standard",
+    "chrome": "flat"
+  },
+  "neutral": {
+    "bg0": "#FDF7DC",
+    "bg1": "#F5EDCB",
+    "bg2": "#F0E7C0",
+    "bg3": "#E7DDB5",
+    "border": "#D4C998",
+    "fg0": "#31281A",
+    "fg1": "#564C37",
+    "fg2": "#857954",
+    "comment": "#6E6244"
+  },
+  "accent": {
+    "primary": "#6A6400",
+    "secondary": "#8F7803"
+  },
+  "status": {
+    "error": "#C8133A",
+    "warning": "#8A5200",
+    "info": "#2266A4",
+    "success": "#17703A"
+  },
+  "syntax": {
+    "keyword": "#273FA8",
+    "string": "#037465",
+    "number": "#A24C00",
+    "function": "#9C1C3A",
+    "type": "#842B75",
+    "variable": "#31281A",
+    "constant": "#16668C",
+    "property": "#2B616D",
+    "operator": "#514D44",
+    "tag": "#7D4DAD",
+    "attribute": "#554C00",
+    "regex": "#A82F5A",
+    "escape": "#4C701A",
+    "decorator": "#8E3F55",
+    "punctuation": "#514D44",
+    "invalid": "#C8133A"
+  },
+  "diff": {
+    "added": "#167434",
+    "removed": "#8A1018",
+    "modified": "#2266A4"
+  },
+  "terminal": {
+    "black": "#31281A",
+    "red": "#BD1634",
+    "green": "#17703A",
+    "yellow": "#7A5800",
+    "blue": "#493CAB",
+    "magenta": "#842B75",
+    "cyan": "#1C719A",
+    "white": "#7A6E4E",
+    "brightBlack": "#564C37",
+    "brightRed": "#D03A1A",
+    "brightGreen": "#2E7A18",
+    "brightYellow": "#A05A00",
+    "brightBlue": "#3F5FD0",
+    "brightMagenta": "#A0399A",
+    "brightCyan": "#0A5878",
+    "brightWhite": "#5E5238"
+  },
+  "fontStyles": {
+    "keyword": "bold"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "kasumi",
+  "name": "Hiyori Kasumi Light",
+  "tags": {
+    "temperature": "neutral",
+    "accent": "achromatic-leaning (single slate-blue accent)",
+    "saturation": "muted",
+    "contrast": "soft",
+    "chrome": "bordered"
+  },
+  "neutral": {
+    "bg0": "#F3F4F6",
+    "bg1": "#E7E9EE",
+    "bg2": "#DDE0E5",
+    "bg3": "#D1D4DA",
+    "border": "#BABEC4",
+    "fg0": "#2D3037",
+    "fg1": "#4C5058",
+    "fg2": "#74777F",
+    "comment": "#606A7A"
+  },
+  "accent": {
+    "primary": "#4A5A78",
+    "secondary": "#34425E"
+  },
+  "status": {
+    "error": "#942124",
+    "warning": "#7B5F1B",
+    "info": "#376078",
+    "success": "#295935"
+  },
+  "syntax": {
+    "keyword": "#363F48",
+    "string": "#4C6952",
+    "number": "#734B3C",
+    "function": "#3B5570",
+    "type": "#4A4C4F",
+    "variable": "#2D3037",
+    "constant": "#603E33",
+    "property": "#49515A",
+    "operator": "#5C6068",
+    "tag": "#745148",
+    "attribute": "#49677d",
+    "regex": "#39553F",
+    "escape": "#7a5938",
+    "decorator": "#735556",
+    "punctuation": "#5C6068",
+    "invalid": "#A83634"
+  },
+  "diff": {
+    "added": "#1B4D2A",
+    "removed": "#A64C47",
+    "modified": "#3F6789"
+  },
+  "terminal": {
+    "black": "#2D3037",
+    "red": "#A64C47",
+    "green": "#225A31",
+    "yellow": "#7E5D1D",
+    "blue": "#356391",
+    "magenta": "#7D5279",
+    "cyan": "#286F76",
+    "white": "#767980",
+    "brightBlack": "#52555B",
+    "brightRed": "#8A2222",
+    "brightGreen": "#0F3F1F",
+    "brightYellow": "#554704",
+    "brightBlue": "#204B7F",
+    "brightMagenta": "#683964",
+    "brightCyan": "#05585F",
+    "brightWhite": "#5F6269"
+  },
+  "fontStyles": {
+    "keyword": "bold",
+    "type": "italic",
+    "decorator": "italic"
+  }
+}

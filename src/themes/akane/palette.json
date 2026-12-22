@@ -1,0 +1,76 @@
+{
+  "id": "akane",
+  "name": "Hiyori Akane Light",
+  "tags": {
+    "temperature": "warm",
+    "accent": "red (akane)",
+    "saturation": "standard",
+    "contrast": "standard",
+    "chrome": "bordered"
+  },
+  "neutral": {
+    "bg0": "#FFF8F5",
+    "bg1": "#F7EEEB",
+    "bg2": "#EBE0DC",
+    "bg3": "#E0D5D1",
+    "border": "#CDBDB7",
+    "fg0": "#322621",
+    "fg1": "#574A45",
+    "fg2": "#7C6E69",
+    "comment": "#6F625D"
+  },
+  "accent": {
+    "primary": "#BE241F",
+    "secondary": "#8C3A2B"
+  },
+  "status": {
+    "error": "#7C1A4B",
+    "warning": "#8A5601",
+    "info": "#06658E",
+    "success": "#0E653F"
+  },
+  "syntax": {
+    "keyword": "#A82430",
+    "string": "#0E653F",
+    "number": "#6F5000",
+    "function": "#345FB2",
+    "type": "#5E3685",
+    "variable": "#322621",
+    "constant": "#057176",
+    "property": "#36576A",
+    "operator": "#574A45",
+    "tag": "#7F366A",
+    "attribute": "#4A4FA8",
+    "regex": "#A33A63",
+    "escape": "#06658E",
+    "decorator": "#A25000",
+    "punctuation": "#4D403B",
+    "invalid": "#7C1A4B"
+  },
+  "diff": {
+    "added": "#0B5035",
+    "removed": "#BF3D29",
+    "modified": "#06658E"
+  },
+  "terminal": {
+    "black": "#322621",
+    "red": "#B8281F",
+    "green": "#0E653F",
+    "yellow": "#7A5600",
+    "blue": "#345FB2",
+    "magenta": "#7F366A",
+    "cyan": "#057176",
+    "white": "#8C7F7A",
+    "brightBlack": "#574A45",
+    "brightRed": "#961F1B",
+    "brightGreen": "#0B5635",
+    "brightYellow": "#6F4600",
+    "brightBlue": "#264C94",
+    "brightMagenta": "#662B55",
+    "brightCyan": "#045A5E",
+    "brightWhite": "#746762"
+  },
+  "fontStyles": {
+    "comment": "italic"
+  }
+}

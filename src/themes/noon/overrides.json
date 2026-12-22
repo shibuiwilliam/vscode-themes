@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "list.activeSelectionBackground": "#0847C452",
+    "editor.selectionBackground": "#0847C44D",
+    "list.inactiveSelectionBackground": "#0847C426",
+    "list.focusOutline": "#0847C4",
+    "list.focusAndSelectionOutline": "#0847C4",
+    "list.inactiveFocusOutline": "#7A7A86",
+    "editor.selectionHighlightBorder": "#0847C480",
+    "button.border": "#7A7A86",
+    "button.secondaryBackground": "#D0D0D8",
+    "editor.wordHighlightBackground": "#55555F2E",
+    "editor.wordHighlightTextBackground": "#55555F2E",
+    "editor.wordHighlightStrongBackground": "#55555F40",
+    "editorIndentGuide.background1": "#7A7A8666",
+    "editorIndentGuide.background": "#7A7A8666"
+  }
+}

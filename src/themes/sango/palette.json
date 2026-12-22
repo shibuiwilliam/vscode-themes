@@ -1,0 +1,77 @@
+{
+  "id": "sango",
+  "name": "Hiyori Sango Light",
+  "tags": {
+    "temperature": "tinted",
+    "tint": "peach/coral",
+    "accent": "coral/teal",
+    "saturation": "standard",
+    "contrast": "standard",
+    "chrome": "flat"
+  },
+  "neutral": {
+    "bg0": "#FFF4EA",
+    "bg1": "#f8e8db",
+    "bg2": "#eeded1",
+    "bg3": "#e5d4c7",
+    "border": "#d6bfb4",
+    "fg0": "#31221d",
+    "fg1": "#5c4841",
+    "fg2": "#8b756d",
+    "comment": "#765c56"
+  },
+  "accent": {
+    "primary": "#057176",
+    "secondary": "#b9381f"
+  },
+  "status": {
+    "error": "#7d0333",
+    "warning": "#944f04",
+    "info": "#026a9d",
+    "success": "#04764c"
+  },
+  "syntax": {
+    "keyword": "#9e170c",
+    "string": "#10602d",
+    "number": "#7b5f01",
+    "function": "#066e73",
+    "type": "#5e3594",
+    "variable": "#31221d",
+    "constant": "#901674",
+    "property": "#315265",
+    "operator": "#56423c",
+    "tag": "#0568a4",
+    "attribute": "#2b7351",
+    "regex": "#026b58",
+    "escape": "#99415a",
+    "decorator": "#5953b5",
+    "punctuation": "#423b39",
+    "invalid": "#7d0333"
+  },
+  "diff": {
+    "added": "#04755b",
+    "removed": "#860f23",
+    "modified": "#2266a4"
+  },
+  "terminal": {
+    "black": "#31221d",
+    "red": "#a51f1b",
+    "green": "#056a3b",
+    "yellow": "#7e6f01",
+    "blue": "#1e5ba1",
+    "magenta": "#8a3785",
+    "cyan": "#057176",
+    "white": "#91837c",
+    "brightBlack": "#524440",
+    "brightRed": "#770116",
+    "brightGreen": "#00502b",
+    "brightYellow": "#654702",
+    "brightBlue": "#0b3d8b",
+    "brightMagenta": "#73176f",
+    "brightCyan": "#005256",
+    "brightWhite": "#736660"
+  },
+  "fontStyles": {
+    "keyword": "bold"
+  }
+}

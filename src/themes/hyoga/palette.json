@@ -1,0 +1,77 @@
+{
+  "id": "hyoga",
+  "name": "Hiyori Hyoga Light",
+  "tags": {
+    "temperature": "cool",
+    "accent": "cyan/teal",
+    "saturation": "muted",
+    "contrast": "standard",
+    "chrome": "flat"
+  },
+  "neutral": {
+    "bg0": "#E9FBFA",
+    "bg1": "#D1EFEE",
+    "bg2": "#C1E6E5",
+    "bg3": "#B3DCDB",
+    "border": "#9CC7C6",
+    "fg0": "#152A32",
+    "fg1": "#3B5158",
+    "fg2": "#617980",
+    "comment": "#546A78"
+  },
+  "accent": {
+    "primary": "#076978",
+    "secondary": "#044F69"
+  },
+  "status": {
+    "error": "#9B0F1B",
+    "warning": "#855E05",
+    "info": "#136B94",
+    "success": "#0B764D"
+  },
+  "syntax": {
+    "keyword": "#00646B",
+    "string": "#2A6F47",
+    "number": "#A04F27",
+    "function": "#525CA1",
+    "type": "#1C4B70",
+    "variable": "#142A30",
+    "constant": "#7E478A",
+    "property": "#4A6590",
+    "operator": "#3C4B4E",
+    "tag": "#97464F",
+    "attribute": "#5E6B10",
+    "regex": "#2A6785",
+    "escape": "#785C10",
+    "decorator": "#8A4A74",
+    "punctuation": "#3C4B4E",
+    "invalid": "#AC1922"
+  },
+  "diff": {
+    "added": "#0B764D",
+    "removed": "#A5292B",
+    "modified": "#1B6C8C"
+  },
+  "terminal": {
+    "black": "#142A30",
+    "red": "#9E2225",
+    "green": "#1E7546",
+    "yellow": "#8C6C1F",
+    "blue": "#2E598F",
+    "magenta": "#73417E",
+    "cyan": "#076B6F",
+    "white": "#5F7174",
+    "brightBlack": "#3A5256",
+    "brightRed": "#760A12",
+    "brightGreen": "#095C34",
+    "brightYellow": "#694E00",
+    "brightBlue": "#164781",
+    "brightMagenta": "#61316C",
+    "brightCyan": "#04585C",
+    "brightWhite": "#7C8F92"
+  },
+  "fontStyles": {
+    "keyword": "bold",
+    "comment": "italic"
+  }
+}

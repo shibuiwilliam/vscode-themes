@@ -1,0 +1,150 @@
+{
+  "name": "hiyori-themes",
+  "displayName": "Hiyori",
+  "description": "Bright, readable light color themes for VS Code in many flavors.",
+  "version": "0.1.0",
+  "publisher": "hiyori-themes",
+  "license": "Apache-2.0",
+  "private": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shibuiwilliam/vscode-themes"
+  },
+  "homepage": "https://github.com/shibuiwilliam/vscode-themes#readme",
+  "bugs": {
+    "url": "https://github.com/shibuiwilliam/vscode-themes/issues"
+  },
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#FBFAF6",
+    "theme": "light"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "light theme",
+    "color theme",
+    "bright"
+  ],
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "preview": "node scripts/preview.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "package": "npm run build && npx vsce package"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Hiyori Akane Light",
+        "uiTheme": "vs",
+        "path": "./themes/akane-color-theme.json"
+      },
+      {
+        "label": "Hiyori Dune Light",
+        "uiTheme": "vs",
+        "path": "./themes/dune-color-theme.json"
+      },
+      {
+        "label": "Hiyori Fuji Light",
+        "uiTheme": "vs",
+        "path": "./themes/fuji-color-theme.json"
+      },
+      {
+        "label": "Hiyori Hyoga Light",
+        "uiTheme": "vs",
+        "path": "./themes/hyoga-color-theme.json"
+      },
+      {
+        "label": "Hiyori Kasumi Light",
+        "uiTheme": "vs",
+        "path": "./themes/kasumi-color-theme.json"
+      },
+      {
+        "label": "Hiyori Kohaku Light",
+        "uiTheme": "vs",
+        "path": "./themes/kohaku-color-theme.json"
+      },
+      {
+        "label": "Hiyori Matcha Light",
+        "uiTheme": "vs",
+        "path": "./themes/matcha-color-theme.json"
+      },
+      {
+        "label": "Hiyori Noon Light",
+        "uiTheme": "vs",
+        "path": "./themes/noon-color-theme.json"
+      },
+      {
+        "label": "Hiyori Ramune Light",
+        "uiTheme": "vs",
+        "path": "./themes/ramune-color-theme.json"
+      },
+      {
+        "label": "Hiyori Ruri Light",
+        "uiTheme": "vs",
+        "path": "./themes/ruri-color-theme.json"
+      },
+      {
+        "label": "Hiyori Sakura Light",
+        "uiTheme": "vs",
+        "path": "./themes/sakura-color-theme.json"
+      },
+      {
+        "label": "Hiyori Sango Light",
+        "uiTheme": "vs",
+        "path": "./themes/sango-color-theme.json"
+      },
+      {
+        "label": "Hiyori Seiji Light",
+        "uiTheme": "vs",
+        "path": "./themes/seiji-color-theme.json"
+      },
+      {
+        "label": "Hiyori Snow Light",
+        "uiTheme": "vs",
+        "path": "./themes/snow-color-theme.json"
+      },
+      {
+        "label": "Hiyori Sorairo Light",
+        "uiTheme": "vs",
+        "path": "./themes/sorairo-color-theme.json"
+      },
+      {
+        "label": "Hiyori Sumi Light",
+        "uiTheme": "vs",
+        "path": "./themes/sumi-color-theme.json"
+      },
+      {
+        "label": "Hiyori Tsutsuji Light",
+        "uiTheme": "vs",
+        "path": "./themes/tsutsuji-color-theme.json"
+      },
+      {
+        "label": "Hiyori Wakaba Light",
+        "uiTheme": "vs",
+        "path": "./themes/wakaba-color-theme.json"
+      },
+      {
+        "label": "Hiyori Washi Light",
+        "uiTheme": "vs",
+        "path": "./themes/washi-color-theme.json"
+      },
+      {
+        "label": "Hiyori Yuzu Light",
+        "uiTheme": "vs",
+        "path": "./themes/yuzu-color-theme.json"
+      }
+    ]
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^4.1.1",
+    "shiki": "^4.8.1"
+  }
+}

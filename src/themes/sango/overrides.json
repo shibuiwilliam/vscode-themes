@@ -1,0 +1,16 @@
+{
+  "colors": {
+    "list.activeSelectionBackground": "#E8C3B6",
+    "list.focusBackground": "#E8C3B6",
+    "menu.selectionBackground": "#E8C3B6",
+    "quickInputList.focusBackground": "#E8C3B6",
+    "editorSuggestWidget.selectedBackground": "#E8C3B6",
+    "peekViewResult.selectionBackground": "#E8C3B6",
+    "list.inactiveSelectionBackground": "#F2DCD1",
+    "editor.selectionBackground": "#F5D8CC",
+    "editor.inactiveSelectionBackground": "#F7E4DB",
+    "terminal.selectionBackground": "#F5D8CC",
+    "activityBar.background": "#E8D3C4",
+    "editorError.background": "#7D033320"
+  }
+}

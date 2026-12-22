@@ -1,0 +1,12 @@
+{
+  "id": "sorairo",
+  "name": "Hiyori Sorairo Light",
+  "tags": { "temperature": "cool", "accent": "sky blue/teal", "saturation": "standard", "contrast": "standard", "chrome": "bordered" },
+  "neutral": { "bg0": "#F2F8FD", "bg1": "#E6F0F9", "bg2": "#DAE8F4", "bg3": "#CDDFEE", "border": "#B6CADB", "fg0": "#242F3D", "fg1": "#415263", "fg2": "#677888", "comment": "#516D81" },
+  "accent": { "primary": "#0470A5", "secondary": "#0E4F86" },
+  "status": { "error": "#990116", "warning": "#876204", "info": "#2266A4", "success": "#057743" },
+  "syntax": { "keyword": "#2E49B2", "string": "#037064", "number": "#B03D58", "function": "#AB4501", "type": "#7B2F5F", "variable": "#242F3D", "constant": "#4F6A00", "property": "#3E6073", "operator": "#415263", "tag": "#642E8A", "attribute": "#0568A4", "regex": "#5A5F9E", "escape": "#057836", "decorator": "#86398B", "punctuation": "#484E54", "invalid": "#990116" },
+  "diff": { "added": "#057743", "removed": "#A50B25", "modified": "#2266A4" },
+  "terminal": { "black": "#242F3D", "red": "#9B0F1B", "green": "#218041", "yellow": "#7D5E07", "blue": "#305EB7", "magenta": "#903D8B", "cyan": "#047781", "white": "#556574", "brightBlack": "#454E58", "brightRed": "#BE241F", "brightGreen": "#197037", "brightYellow": "#755000", "brightBlue": "#204CA4", "brightMagenta": "#84307F", "brightCyan": "#02646D", "brightWhite": "#7D8892" },
+  "fontStyles": { "keyword": "bold", "comment": "italic" }
+}

@@ -1,0 +1,11 @@
+{
+  "colors": {
+    "editor.lineHighlightBackground": "#D1D4DA59",
+    "editor.selectionBackground": "#4A5A7826",
+    "editor.wordHighlightBackground": "#7A5F1022",
+    "editor.wordHighlightStrongBackground": "#7A5F1033",
+    "editor.wordHighlightTextBackground": "#7A5F1022",
+    "diffEditor.insertedTextBackground": "#1B4D2A40",
+    "diffEditor.removedTextBackground": "#B0302A40"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "wakaba",
+  "name": "Hiyori Wakaba Light",
+  "tags": {
+    "temperature": "neutral",
+    "accent": "green",
+    "saturation": "vivid",
+    "contrast": "standard",
+    "chrome": "bordered"
+  },
+  "neutral": {
+    "bg0": "#F8FDF6",
+    "bg1": "#EEF6EA",
+    "bg2": "#E6EFE1",
+    "bg3": "#D9E6D2",
+    "border": "#B9CFB0",
+    "fg0": "#242E26",
+    "fg1": "#445146",
+    "fg2": "#727E74",
+    "comment": "#5B6F5E"
+  },
+  "accent": {
+    "primary": "#257E03",
+    "secondary": "#035D28"
+  },
+  "status": {
+    "error": "#A70119",
+    "warning": "#866402",
+    "info": "#1666AA",
+    "success": "#1A8210"
+  },
+  "syntax": {
+    "keyword": "#4335B3",
+    "string": "#006B74",
+    "number": "#802180",
+    "function": "#2E7601",
+    "type": "#0470A5",
+    "variable": "#242E26",
+    "constant": "#8A3A00",
+    "property": "#3F5F8A",
+    "operator": "#404B42",
+    "tag": "#A8325E",
+    "attribute": "#6B4F00",
+    "regex": "#1F6F4A",
+    "escape": "#8A3FB0",
+    "decorator": "#A83A84",
+    "punctuation": "#4B524C",
+    "invalid": "#BE222A"
+  },
+  "diff": {
+    "added": "#025112",
+    "removed": "#C5293D",
+    "modified": "#286CAB"
+  },
+  "terminal": {
+    "black": "#242E26",
+    "red": "#A70119",
+    "green": "#065801",
+    "yellow": "#8B6E01",
+    "blue": "#1762B6",
+    "magenta": "#833794",
+    "cyan": "#006B74",
+    "white": "#737974",
+    "brightBlack": "#465047",
+    "brightRed": "#8A0013",
+    "brightGreen": "#0A6B01",
+    "brightYellow": "#705800",
+    "brightBlue": "#0053A4",
+    "brightMagenta": "#692278",
+    "brightCyan": "#045E66",
+    "brightWhite": "#858B86"
+  },
+  "fontStyles": {
+    "keyword": "bold"
+  }
+}

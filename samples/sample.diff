@@ -1,0 +1,11 @@
+diff --git a/src/app.ts b/src/app.ts
+index 3f2a1b0..9c4d7e2 100644
+--- a/src/app.ts
++++ b/src/app.ts
+@@ -10,7 +10,8 @@ export function start(port: number) {
+   const server = createServer();
+-  server.listen(3000);
++  server.listen(port);
++  console.log(`listening on ${port}`);
+   return server;
+ }

@@ -1,0 +1,82 @@
+{
+  "id": "sumi",
+  "name": "Hiyori Sumi Light",
+  "tags": {
+    "temperature": "warm",
+    "accent": "ink/indigo",
+    "saturation": "vivid",
+    "contrast": "high",
+    "chrome": "bordered"
+  },
+  "neutral": {
+    "bg0": "#FFFDF7",
+    "bg1": "#F7EFE0",
+    "bg2": "#F0E5D2",
+    "bg3": "#E7DBC7",
+    "border": "#7A6C5C",
+    "fg0": "#1A1612",
+    "fg1": "#494137",
+    "fg2": "#786C5F",
+    "comment": "#536357"
+  },
+  "accent": {
+    "primary": "#2043A3",
+    "secondary": "#AB3415"
+  },
+  "status": {
+    "error": "#A8101A",
+    "warning": "#935D00",
+    "info": "#005A9D",
+    "success": "#1E8A45"
+  },
+  "syntax": {
+    "keyword": "#273FA8",
+    "string": "#0D6332",
+    "number": "#605400",
+    "function": "#9D3207",
+    "type": "#005A6A",
+    "variable": "#1A1612",
+    "constant": "#732F87",
+    "property": "#4F4A78",
+    "operator": "#4A423B",
+    "tag": "#92123B",
+    "attribute": "#265685",
+    "regex": "#05635B",
+    "escape": "#7F3F00",
+    "decorator": "#842A64",
+    "punctuation": "#4A423B",
+    "invalid": "#A8101A"
+  },
+  "diff": {
+    "added": "#003D22",
+    "removed": "#AB1219",
+    "modified": "#00569A"
+  },
+  "terminal": {
+    "black": "#1A1612",
+    "red": "#A8201F",
+    "green": "#00583A",
+    "yellow": "#8F6100",
+    "blue": "#2043A3",
+    "magenta": "#8A2D6E",
+    "cyan": "#05635B",
+    "white": "#6F665B",
+    "brightBlack": "#494137",
+    "brightRed": "#C2181D",
+    "brightGreen": "#0F7440",
+    "brightYellow": "#756A00",
+    "brightBlue": "#2E55C0",
+    "brightMagenta": "#9C3A82",
+    "brightCyan": "#0A7A70",
+    "brightWhite": "#5A5046"
+  },
+  "fontStyles": {
+    "keyword": "bold",
+    "function": "",
+    "type": "bold",
+    "tag": "bold",
+    "decorator": "italic",
+    "constant": "bold",
+    "comment": "italic"
+  }
+}

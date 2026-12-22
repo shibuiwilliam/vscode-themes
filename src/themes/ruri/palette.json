@@ -1,0 +1,12 @@
+{
+  "id": "ruri",
+  "name": "Hiyori Ruri Light",
+  "tags": { "temperature": "cool", "accent": "ultramarine", "saturation": "vivid", "contrast": "standard", "chrome": "flat" },
+  "neutral": { "bg0": "#F0F3FF", "bg1": "#E2E7FD", "bg2": "#D9DFF6", "bg3": "#CFD5ED", "border": "#B4BCDF", "fg0": "#1E2343", "fg1": "#424B6E", "fg2": "#657092", "comment": "#546480" },
+  "accent": { "primary": "#3537D7", "secondary": "#3E1AA6" },
+  "status": { "error": "#94020D", "warning": "#8D5E05", "info": "#3537D7", "success": "#1E7A4A" },
+  "syntax": { "keyword": "#3C15A3", "string": "#066565", "number": "#A83825", "function": "#0064C3", "type": "#20376E", "variable": "#1E2343", "constant": "#6E519D", "property": "#435E88", "operator": "#2F3664", "tag": "#373FCA", "attribute": "#006399", "regex": "#941F6D", "escape": "#8C3F91", "decorator": "#6F2C96", "punctuation": "#424756", "invalid": "#94020D" },
+  "diff": { "added": "#00513F", "removed": "#C0332B", "modified": "#3537D7" },
+  "terminal": { "black": "#1E2343", "red": "#94020D", "green": "#00513F", "yellow": "#946400", "blue": "#3537D7", "magenta": "#941F6D", "cyan": "#056374", "white": "#7E8CA6", "brightBlack": "#424B6E", "brightRed": "#C0332B", "brightGreen": "#17603A", "brightYellow": "#6B4800", "brightBlue": "#0064C3", "brightMagenta": "#6F2C96", "brightCyan": "#034A55", "brightWhite": "#657092" },
+  "fontStyles": { "keyword": "bold", "comment": "italic", "decorator": "italic" }
+}

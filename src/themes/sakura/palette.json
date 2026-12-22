@@ -1,0 +1,11 @@
+{
+  "id": "sakura",
+  "name": "Hiyori Sakura Light",
+  "tags": { "temperature": "tinted", "tint": "pink", "accent": "rose/plum", "saturation": "standard", "contrast": "soft", "chrome": "flat" },
+  "neutral": { "bg0": "#FFF5F7", "bg1": "#F6E4E8", "bg2": "#EFD9DE", "bg3": "#E8CFD5", "border": "#D9BBC1", "fg0": "#473745", "fg1": "#655160", "fg2": "#867481", "comment": "#736170" },
+  "accent": { "primary": "#A53458", "secondary": "#7B3785" },
+  "status": { "error": "#8F2A30", "warning": "#915B02", "info": "#236B8F", "success": "#3C7A47" },
+  "syntax": { "keyword": "#7B3785", "string": "#377029", "number": "#B13E06", "function": "#1D60AD", "type": "#9F285A", "variable": "#473745", "constant": "#055959", "property": "#2B6991", "operator": "#655160", "tag": "#8A4F7C", "attribute": "#815B04", "regex": "#7A5A2E", "escape": "#B13E06", "decorator": "#7448B8", "punctuation": "#5E4A58", "invalid": "#B02A2D" },
+  "diff": { "added": "#04764C", "removed": "#8A1616", "modified": "#816501" },
+  "terminal": { "black": "#473745", "red": "#8F2A30", "green": "#3C7A47", "yellow": "#915B02", "blue": "#535D9C", "magenta": "#7B3785", "cyan": "#02736E", "white": "#968390", "brightBlack": "#4F444B", "brightRed": "#7A1E25", "brightGreen": "#2A6636", "brightYellow": "#774F02", "brightBlue": "#224FA7", "brightMagenta": "#8E389B", "brightCyan": "#045F5F", "brightWhite": "#867481" }
+}

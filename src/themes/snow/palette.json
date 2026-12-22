@@ -1,0 +1,11 @@
+{
+  "id": "snow",
+  "name": "Hiyori Snow Light",
+  "tags": { "temperature": "neutral", "accent": "blue", "saturation": "standard", "contrast": "standard", "chrome": "bordered" },
+  "neutral": { "bg0": "#FBFCFE", "bg1": "#F1F3F6", "bg2": "#E7EAEE", "bg3": "#DEE2E7", "border": "#CBD0D7", "fg0": "#242B36", "fg1": "#454E5B", "fg2": "#6E7581", "comment": "#636C7B" },
+  "accent": { "primary": "#285CC2", "secondary": "#214092" },
+  "status": { "error": "#C4352C", "warning": "#8A5A00", "info": "#1E6FB5", "success": "#2B7440" },
+  "syntax": { "keyword": "#4C41B2", "string": "#2B7440", "number": "#B24B0A", "function": "#0A6E94", "type": "#6A4A12", "variable": "#242B36", "constant": "#8E2A78", "property": "#405B72", "operator": "#454E5B", "tag": "#285CC2", "attribute": "#7A4B9A", "regex": "#8E2A78", "escape": "#B24B0A", "decorator": "#7A4B9A", "punctuation": "#4E5767", "invalid": "#C4352C" },
+  "diff": { "added": "#2B7440", "removed": "#C4352C", "modified": "#8A5A00" },
+  "terminal": { "black": "#242B36", "red": "#C4352C", "green": "#2B7440", "yellow": "#8A5A00", "blue": "#285CC2", "magenta": "#8E2A78", "cyan": "#0A6E94", "white": "#6E7581", "brightBlack": "#454E5B", "brightRed": "#A82920", "brightGreen": "#1E5A30", "brightYellow": "#6A4A12", "brightBlue": "#214092", "brightMagenta": "#7A4B9A", "brightCyan": "#075A7A", "brightWhite": "#868E9C" }
+}

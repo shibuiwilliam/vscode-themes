@@ -1,0 +1,77 @@
+{
+  "id": "ramune",
+  "name": "Hiyori Ramune Light",
+  "tags": {
+    "temperature": "neutral",
+    "accent": "multi (blue/pink/green)",
+    "saturation": "vivid",
+    "contrast": "standard",
+    "chrome": "flat"
+  },
+  "neutral": {
+    "bg0": "#FDFEFF",
+    "bg1": "#E8F5FC",
+    "bg2": "#D8ECF6",
+    "bg3": "#D3E8F2",
+    "border": "#B8CFDB",
+    "fg0": "#1E2638",
+    "fg1": "#404E60",
+    "fg2": "#657383",
+    "comment": "#66675F"
+  },
+  "accent": {
+    "primary": "#B5236E",
+    "secondary": "#0568A4",
+    "onPrimary": "#FFFFFF"
+  },
+  "status": {
+    "error": "#B2002A",
+    "warning": "#8F6200",
+    "info": "#0568A4",
+    "success": "#026A2E"
+  },
+  "syntax": {
+    "keyword": "#A80F72",
+    "string": "#02712B",
+    "number": "#B04A00",
+    "function": "#0465AF",
+    "type": "#6529A9",
+    "variable": "#1E2638",
+    "constant": "#025D6B",
+    "property": "#384A7E",
+    "tag": "#08707F",
+    "attribute": "#2F5800",
+    "regex": "#4B4FC9",
+    "escape": "#8C5A00",
+    "decorator": "#80378C",
+    "punctuation": "#404952",
+    "operator": "#3E5260",
+    "invalid": "#C2000E"
+  },
+  "diff": {
+    "added": "#045D33",
+    "removed": "#CD285E",
+    "modified": "#036EAE"
+  },
+  "terminal": {
+    "black": "#1E2638",
+    "red": "#B2002A",
+    "green": "#02602F",
+    "yellow": "#8F6700",
+    "blue": "#0465AF",
+    "magenta": "#AE1173",
+    "cyan": "#06717A",
+    "white": "#6A7480",
+    "brightBlack": "#404E60",
+    "brightRed": "#E1002D",
+    "brightGreen": "#07853A",
+    "brightYellow": "#815B04",
+    "brightBlue": "#005A9D",
+    "brightMagenta": "#9E0067",
+    "brightCyan": "#02646D",
+    "brightWhite": "#55606C"
+  },
+  "fontStyles": {
+    "keyword": "bold"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../../palette.schema.json",
+  "id": "washi",
+  "name": "Hiyori Washi Light",
+  "tags": { "temperature": "warm", "accent": "indigo/vermilion", "saturation": "muted", "contrast": "standard", "chrome": "flat" },
+  "neutral": { "bg0": "#FAF6EE", "bg1": "#F0EBE1", "bg2": "#E6E0D6", "bg3": "#DBD6CC", "border": "#D0C9BC", "fg0": "#2D251C", "fg1": "#5D5449", "fg2": "#857B6F", "comment": "#685E51" },
+  "accent": { "primary": "#2E4A8C", "secondary": "#A23F30" },
+  "status": { "error": "#8C1B2D", "warning": "#826404", "info": "#2F5FA0", "success": "#2E7A4A" },
+  "syntax": { "keyword": "#324A83", "string": "#416729", "number": "#9B471B", "function": "#0A6A78", "type": "#6B3C67", "variable": "#2D251C", "constant": "#454513", "property": "#46525E", "operator": "#4A3F33", "tag": "#9C3E5A", "attribute": "#1B6B58", "regex": "#A8404A", "escape": "#A8404A", "decorator": "#755B93", "punctuation": "#504C48", "invalid": "#8C1B2D" },
+  "diff": { "added": "#2A7044", "removed": "#8C1B2D", "modified": "#826404" },
+  "terminal": { "black": "#2D251C", "red": "#8C1B2D", "green": "#2E7A4A", "yellow": "#826404", "blue": "#324A83", "magenta": "#6B3C67", "cyan": "#0A6A78", "white": "#6F6558", "brightBlack": "#5D5449", "brightRed": "#C02A24", "brightGreen": "#2F5A2F", "brightYellow": "#6E4C10", "brightBlue": "#243C75", "brightMagenta": "#5A2E57", "brightCyan": "#064F5E", "brightWhite": "#5A5148" }
+}

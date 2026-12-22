@@ -1,0 +1,12 @@
+{
+  "id": "noon",
+  "name": "Hiyori Noon Light",
+  "tags": { "temperature": "neutral", "accent": "blue/red", "saturation": "vivid", "contrast": "high", "chrome": "bordered" },
+  "neutral": { "bg0": "#FFFFFF", "bg1": "#F2F2F5", "bg2": "#E6E6EB", "bg3": "#D9D9E0", "border": "#7A7A86", "fg0": "#050508", "fg1": "#26262E", "fg2": "#666670", "comment": "#4D566B" },
+  "accent": { "primary": "#0847C4", "secondary": "#BB0414" },
+  "status": { "error": "#BB0414", "warning": "#6C5500", "info": "#0256A9", "success": "#016D3C" },
+  "syntax": { "keyword": "#721A00", "string": "#015C41", "number": "#6130B1", "function": "#0E4EC8", "type": "#024B59", "variable": "#050508", "constant": "#854A00", "property": "#2E2F6B", "operator": "#1A1A22", "tag": "#890A6E", "attribute": "#6C5500", "regex": "#035B88", "escape": "#A30660", "decorator": "#6E228B", "punctuation": "#2A2A33", "invalid": "#A8002E" },
+  "diff": { "added": "#025449", "removed": "#A20118", "modified": "#0256A9" },
+  "terminal": { "black": "#050508", "red": "#BB0414", "green": "#016D3C", "yellow": "#6C5500", "blue": "#0847C4", "magenta": "#890A6E", "cyan": "#02515F", "white": "#5A5A66", "brightBlack": "#3A3A44", "brightRed": "#A8030F", "brightGreen": "#00552A", "brightYellow": "#5E4A00", "brightBlue": "#0636A0", "brightMagenta": "#6E228B", "brightCyan": "#00424F", "brightWhite": "#474751" },
+  "fontStyles": { "keyword": "bold", "type": "bold", "tag": "bold", "decorator": "italic", "comment": "italic" }
+}

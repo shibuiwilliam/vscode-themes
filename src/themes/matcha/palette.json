@@ -1,0 +1,77 @@
+{
+  "id": "matcha",
+  "name": "Hiyori Matcha Light",
+  "tags": {
+    "temperature": "tinted",
+    "tint": "green",
+    "accent": "green/azuki",
+    "saturation": "muted",
+    "contrast": "standard",
+    "chrome": "flat"
+  },
+  "neutral": {
+    "bg0": "#f0f7e1",
+    "bg1": "#e2ead1",
+    "bg2": "#d6e1c4",
+    "bg3": "#cbd6b8",
+    "border": "#b1bd9d",
+    "fg0": "#222c20",
+    "fg1": "#424f3f",
+    "fg2": "#677361",
+    "comment": "#67604d"
+  },
+  "accent": {
+    "primary": "#356a20",
+    "secondary": "#144623"
+  },
+  "status": {
+    "error": "#800119",
+    "warning": "#7e5e01",
+    "info": "#2765a5",
+    "success": "#197037"
+  },
+  "syntax": {
+    "keyword": "#6e204b",
+    "string": "#0c6785",
+    "number": "#9f4229",
+    "function": "#20691f",
+    "type": "#4c2979",
+    "variable": "#222c20",
+    "constant": "#06625f",
+    "property": "#27515b",
+    "operator": "#344136",
+    "tag": "#295ca5",
+    "attribute": "#554f02",
+    "regex": "#9a4156",
+    "escape": "#016c46",
+    "decorator": "#6c4c8f",
+    "punctuation": "#4b4e49",
+    "invalid": "#940015"
+  },
+  "diff": {
+    "added": "#197037",
+    "removed": "#800119",
+    "modified": "#7a5b01"
+  },
+  "terminal": {
+    "black": "#222c20",
+    "red": "#b54249",
+    "green": "#005032",
+    "yellow": "#5f4f01",
+    "blue": "#1d5b92",
+    "magenta": "#763671",
+    "cyan": "#057176",
+    "white": "#858c7f",
+    "brightBlack": "#424f3f",
+    "brightRed": "#80011d",
+    "brightGreen": "#175f2a",
+    "brightYellow": "#866701",
+    "brightBlue": "#0e4786",
+    "brightMagenta": "#642560",
+    "brightCyan": "#035e63",
+    "brightWhite": "#5f665a"
+  },
+  "fontStyles": {
+    "keyword": "bold"
+  }
+}

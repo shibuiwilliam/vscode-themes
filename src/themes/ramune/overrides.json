@@ -1,0 +1,14 @@
+{
+  "colors": {
+    "list.activeSelectionBackground": "#F3CFE2",
+    "list.inactiveSelectionBackground": "#F7E1EC",
+    "list.focusBackground": "#F3CFE2",
+    "menu.selectionBackground": "#F3CFE2",
+    "editorSuggestWidget.selectedBackground": "#F3CFE2",
+    "quickInputList.focusBackground": "#F3CFE2",
+    "peekViewResult.selectionBackground": "#F3CFE2",
+    "editor.selectionBackground": "#F5D3E6",
+    "terminal.selectionBackground": "#F5D3E6",
+    "editor.selectionHighlightBackground": "#F8E4EF"
+  }
+}

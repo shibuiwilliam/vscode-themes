@@ -1,0 +1,15 @@
+{
+  "colors": {
+    "list.activeSelectionBorder": "#2043A3",
+    "list.inactiveSelectionBorder": "#7A6C5C",
+    "list.focusOutline": "#2043A3",
+    "list.focusAndSelectionOutline": "#2043A3",
+    "button.border": "#1A1612",
+    "menu.selectionBorder": "#2043A3",
+    "editor.selectionHighlightBorder": "#2043A366",
+    "editor.wordHighlightBorder": "#7A6C5C",
+    "editor.wordHighlightStrongBorder": "#2043A3",
+    "editor.selectionBackground": "#2043A338",
+    "editor.inactiveSelectionBackground": "#2043A326"
+  }
+}

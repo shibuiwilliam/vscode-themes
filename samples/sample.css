@@ -1,0 +1,18 @@
+/* Layout tokens */
+:root {
+  --gap: 1.5rem;
+  --brand: #3b5bdb;
+}
+
+.card:hover > .title::after {
+  margin: calc(var(--gap) * 2) 0 0 12px;
+  color: var(--brand);
+  font: 600 14px/1.5 "Inter", sans-serif;
+  background: rgb(250 246 238 / 80%);
+}
+
+#app[data-mode="dark"] { display: grid; }
+
+@media (min-width: 768px) {
+  .card { transition: transform 0.2s ease-in-out; }
+}

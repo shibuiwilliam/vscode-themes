@@ -1,0 +1,128 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "hiyori-palette",
+  "title": "Hiyori theme palette",
+  "description": "Source of truth for one Hiyori light theme. All colors are #RRGGBB (alpha is applied by the build, not by the palette).",
+  "type": "object",
+  "required": ["id", "name", "tags", "neutral", "accent", "status", "syntax", "diff", "terminal"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "type": "string", "pattern": "^_?[a-z][a-z0-9-]*$", "description": "Slug. Must equal the directory name. A leading underscore marks a non-shipped fixture." },
+    "name": { "type": "string", "description": "Display name, e.g. 'Hiyori Washi Light'." },
+    "tags": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["temperature", "accent", "saturation", "contrast", "chrome"],
+      "properties": {
+        "temperature": { "enum": ["neutral", "warm", "cool", "tinted"] },
+        "tint": { "type": "string", "description": "When temperature is 'tinted': the tint name (pink, green, yellow, violet, ...)." },
+        "accent": { "type": "string", "description": "Accent family label, free text (e.g. 'indigo/vermilion')." },
+        "saturation": { "enum": ["muted", "standard", "vivid"] },
+        "contrast": { "enum": ["soft", "standard", "high"] },
+        "chrome": { "enum": ["flat", "bordered"] }
+      }
+    },
+    "neutral": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["bg0", "bg1", "bg2", "bg3", "border", "fg0", "fg1", "fg2", "comment"],
+      "properties": {
+        "bg0": { "$ref": "#/definitions/color", "description": "Editor background (the brightest surface)." },
+        "bg1": { "$ref": "#/definitions/color", "description": "Sidebar, activity bar, title bar, tab bar." },
+        "bg2": { "$ref": "#/definitions/color", "description": "Status bar, section headers, raised/secondary surfaces." },
+        "bg3": { "$ref": "#/definitions/color", "description": "Hover / inactive selection / line highlight base." },
+        "border": { "$ref": "#/definitions/color", "description": "Dividers and input borders." },
+        "fg0": { "$ref": "#/definitions/color", "description": "Main text. >= 7:1 on bg0." },
+        "fg1": { "$ref": "#/definitions/color", "description": "Secondary text (inactive tabs, descriptions). >= 4.5:1 on bg1/bg2." },
+        "fg2": { "$ref": "#/definitions/color", "description": "Faint text (line numbers, placeholders, disabled). >= 3:1." },
+        "comment": { "$ref": "#/definitions/color", "description": "Code comments. >= 4:1 on bg0 and weaker than fg0." }
+      }
+    },
+    "accent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["primary", "secondary"],
+      "properties": {
+        "primary": { "$ref": "#/definitions/color", "description": "Focus, links, buttons, active indicators. >= 3:1 on bg0, and onPrimary text >= 4.5:1 on it." },
+        "secondary": { "$ref": "#/definitions/color", "description": "Secondary highlights (link hover, secondary badges)." },
+        "onPrimary": { "$ref": "#/definitions/color", "description": "Text on accent.primary. Default #FFFFFF." }
+      }
+    },
+    "status": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["error", "warning", "info", "success"],
+      "properties": {
+        "error": { "$ref": "#/definitions/color" },
+        "warning": { "$ref": "#/definitions/color" },
+        "info": { "$ref": "#/definitions/color" },
+        "success": { "$ref": "#/definitions/color" }
+      }
+    },
+    "syntax": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["keyword", "string", "number", "function", "type", "variable", "constant", "property", "operator", "tag", "attribute", "regex", "escape", "decorator", "punctuation", "invalid"],
+      "properties": {
+        "keyword": { "$ref": "#/definitions/color" },
+        "string": { "$ref": "#/definitions/color" },
+        "number": { "$ref": "#/definitions/color" },
+        "function": { "$ref": "#/definitions/color" },
+        "type": { "$ref": "#/definitions/color" },
+        "variable": { "$ref": "#/definitions/color" },
+        "constant": { "$ref": "#/definitions/color" },
+        "property": { "$ref": "#/definitions/color" },
+        "operator": { "$ref": "#/definitions/color" },
+        "tag": { "$ref": "#/definitions/color" },
+        "attribute": { "$ref": "#/definitions/color" },
+        "regex": { "$ref": "#/definitions/color" },
+        "escape": { "$ref": "#/definitions/color" },
+        "decorator": { "$ref": "#/definitions/color" },
+        "punctuation": { "$ref": "#/definitions/color" },
+        "invalid": { "$ref": "#/definitions/color" }
+      }
+    },
+    "diff": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["added", "removed", "modified"],
+      "properties": {
+        "added": { "$ref": "#/definitions/color" },
+        "removed": { "$ref": "#/definitions/color" },
+        "modified": { "$ref": "#/definitions/color" }
+      }
+    },
+    "terminal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["black", "red", "green", "yellow", "blue", "magenta", "cyan", "white", "brightBlack", "brightRed", "brightGreen", "brightYellow", "brightBlue", "brightMagenta", "brightCyan", "brightWhite"],
+      "properties": {
+        "black": { "$ref": "#/definitions/color" },
+        "red": { "$ref": "#/definitions/color" },
+        "green": { "$ref": "#/definitions/color" },
+        "yellow": { "$ref": "#/definitions/color" },
+        "blue": { "$ref": "#/definitions/color" },
+        "magenta": { "$ref": "#/definitions/color" },
+        "cyan": { "$ref": "#/definitions/color" },
+        "white": { "$ref": "#/definitions/color" },
+        "brightBlack": { "$ref": "#/definitions/color" },
+        "brightRed": { "$ref": "#/definitions/color" },
+        "brightGreen": { "$ref": "#/definitions/color" },
+        "brightYellow": { "$ref": "#/definitions/color" },
+        "brightBlue": { "$ref": "#/definitions/color" },
+        "brightMagenta": { "$ref": "#/definitions/color" },
+        "brightCyan": { "$ref": "#/definitions/color" },
+        "brightWhite": { "$ref": "#/definitions/color" }
+      }
+    },
+    "fontStyles": {
+      "type": "object",
+      "description": "Optional per-role font style. Allowed roles: comment, keyword, type, function, tag, decorator, constant, property. Values: '', 'italic', 'bold', 'bold italic'. Default: comment italic, all others none.",
+      "additionalProperties": { "enum": ["", "italic", "bold", "bold italic"] }
+    }
+  },
+  "definitions": {
+    "color": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" }
+  }
+}

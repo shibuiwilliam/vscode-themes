@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "editor.selectionBackground": "#345FB22E",
+    "editor.inactiveSelectionBackground": "#345FB21C",
+    "terminal.selectionBackground": "#345FB22E",
+    "terminal.inactiveSelectionBackground": "#345FB21C",
+    "editor.wordHighlightBackground": "#7C6E6930",
+    "editor.wordHighlightTextBackground": "#7C6E6930",
+    "editor.wordHighlightStrongBackground": "#7C6E6948",
+    "list.activeSelectionBackground": "#BE241F2E",
+    "list.focusBackground": "#BE241F2E",
+    "menu.selectionBackground": "#BE241F2E",
+    "editorSuggestWidget.selectedBackground": "#BE241F2E",
+    "quickInputList.focusBackground": "#BE241F2E",
+    "peekViewResult.selectionBackground": "#BE241F2E",
+    "list.inactiveSelectionBackground": "#BE241F21"
+  }
+}

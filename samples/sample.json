@@ -1,0 +1,8 @@
+{
+  "name": "hiyori-demo",
+  "version": "1.2.0",
+  "private": true,
+  "scripts": { "build": "tsc -p .", "test": "vitest run" },
+  "config": { "retries": 3, "ratio": 0.75, "enabled": true, "fallback": null },
+  "tags": ["light", "theme", "readable"]
+}

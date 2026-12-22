@@ -1,0 +1,75 @@
+{
+  "id": "fuji",
+  "name": "Hiyori Fuji Light",
+  "tags": {
+    "temperature": "tinted",
+    "tint": "violet",
+    "accent": "violet",
+    "saturation": "standard",
+    "contrast": "soft",
+    "chrome": "flat"
+  },
+  "neutral": {
+    "bg0": "#F8F5FD",
+    "bg1": "#EFEAFA",
+    "bg2": "#E5DFF3",
+    "bg3": "#DCD5EC",
+    "border": "#C9C1DC",
+    "fg0": "#423D54",
+    "fg1": "#655F78",
+    "fg2": "#8A8499",
+    "comment": "#675F80"
+  },
+  "accent": {
+    "primary": "#6A43B8",
+    "secondary": "#4F3492",
+    "onPrimary": "#FFFFFF"
+  },
+  "status": {
+    "error": "#BE2F4A",
+    "warning": "#8A5A00",
+    "info": "#2A5CB0",
+    "success": "#1A6B3A"
+  },
+  "syntax": {
+    "keyword": "#076765",
+    "string": "#766202",
+    "number": "#2F62AC",
+    "function": "#8B223E",
+    "type": "#3C2FA3",
+    "variable": "#423D54",
+    "constant": "#8F3410",
+    "property": "#3F4A6A",
+    "operator": "#514B66",
+    "tag": "#A3306F",
+    "attribute": "#565C9B",
+    "regex": "#0B6B8F",
+    "escape": "#2A6E3A",
+    "decorator": "#6A4A9E",
+    "punctuation": "#4C4660",
+    "invalid": "#BE2F4A"
+  },
+  "diff": {
+    "added": "#17663A",
+    "removed": "#B82E48",
+    "modified": "#1B6A8C"
+  },
+  "terminal": {
+    "black": "#3A3550",
+    "red": "#B83A52",
+    "green": "#1F6E3B",
+    "yellow": "#8A5A00",
+    "blue": "#2F5BB0",
+    "magenta": "#8E3A9E",
+    "cyan": "#0A6A7A",
+    "white": "#8A859A",
+    "brightBlack": "#5A5470",
+    "brightRed": "#A02840",
+    "brightGreen": "#175A2F",
+    "brightYellow": "#765000",
+    "brightBlue": "#1F4590",
+    "brightMagenta": "#782A88",
+    "brightCyan": "#07545F",
+    "brightWhite": "#625C77"
+  }
+}

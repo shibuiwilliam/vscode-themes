@@ -1,0 +1,11 @@
+{
+  "id": "fixture",
+  "name": "Hiyori Fixture Light",
+  "tags": { "temperature": "neutral", "accent": "blue", "saturation": "standard", "contrast": "standard", "chrome": "bordered" },
+  "neutral": { "bg0": "#FCFCFD", "bg1": "#F3F4F7", "bg2": "#E9EBF0", "bg3": "#E1E4EA", "border": "#CDD1DA", "fg0": "#1F2430", "fg1": "#4A5163", "fg2": "#7A8194", "comment": "#69708A" },
+  "accent": { "primary": "#2F5BD3", "secondary": "#1F3FA0" },
+  "status": { "error": "#C62828", "warning": "#8A5A00", "info": "#1565C0", "success": "#2E7D32" },
+  "syntax": { "keyword": "#6B3BC4", "string": "#1B7A43", "number": "#A64B06", "function": "#1F5FBF", "type": "#0B6F7C", "variable": "#1F2430", "constant": "#B3365F", "property": "#35557A", "operator": "#4A5163", "tag": "#B3365F", "attribute": "#9A5B00", "regex": "#B3365F", "escape": "#A64B06", "decorator": "#8A4FB0", "punctuation": "#5C6378", "invalid": "#C62828" },
+  "diff": { "added": "#2E7D32", "removed": "#C62828", "modified": "#8A5A00" },
+  "terminal": { "black": "#1F2430", "red": "#C62828", "green": "#2E7D32", "yellow": "#8A5A00", "blue": "#2F5BD3", "magenta": "#8E3FB5", "cyan": "#0F7C8A", "white": "#6B7280", "brightBlack": "#4A5163", "brightRed": "#B71C1C", "brightGreen": "#1B5E20", "brightYellow": "#7A4F00", "brightBlue": "#1F3FA0", "brightMagenta": "#7B2FA0", "brightCyan": "#0B6670", "brightWhite": "#6B7280" }
+}
